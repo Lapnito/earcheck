@@ -148,6 +148,7 @@ iPhone 扬声器对极高频还原很差。戴上耳机，游戏好玩得多，�
 - **支持：** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **邮箱：** tom@lapnito.cz
 - **更多 iOS 应用：** [App Store 上的 Lapnito](https://apps.apple.com/us/developer/id1588955203)
+- **更多 Android 应用：** [Google Play 上的 Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **免责声明：** EarCheck 是一款纯娱乐游戏。它不是医学检测、不是诊断、也不是医疗器械，无法衡量你的听力健康。对听力有任何担忧时，请咨询医生或听力专科人士。
 

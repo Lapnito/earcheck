@@ -148,6 +148,7 @@ iPhoneのスピーカーは超高音域の再生が苦手です。イヤホン�
 - **サポート:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **メール:** tom@lapnito.cz
 - **その他のiOSアプリ:** [App StoreのLapnito](https://apps.apple.com/us/developer/id1588955203)
+- **その他のAndroidアプリ:** [Google PlayのLapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **免責事項:** EarCheckは娯楽目的のゲームです。医学的検査ではなく、診断でもなく、医療機器でもありません。聴覚の健康状態を測定することはできません。聴こえに関する心配がある場合は、医師または聴覚の専門家にご相談ください。
 

@@ -146,6 +146,7 @@
 - **الدعم:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **البريد الإلكتروني:** tom@lapnito.cz
 - **مزيد من تطبيقات iOS:** [Lapnito على App Store](https://apps.apple.com/us/developer/id1588955203)
+- **مزيد من تطبيقات أندرويد:** [Lapnito على Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **إخلاء مسؤولية:** EarCheck لعبة للترفيه فقط. ليست فحصًا طبيًا، وليست تشخيصًا، وليست جهازًا طبيًا. لا يمكنها قياس صحة سمعك. عند أي قلق بشأن سمعك، استشر طبيبًا أو أخصائي سمع.
 

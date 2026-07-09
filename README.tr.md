@@ -148,6 +148,7 @@ Hayır. Analitik yok, izleyici yok, hesap yok, bulut yok. App Store etiketi: "ve
 - **Destek:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **E-posta:** tom@lapnito.cz
 - **Daha fazla iOS uygulaması:** [App Store'da Lapnito](https://apps.apple.com/us/developer/id1588955203)
+- **Daha fazla Android uygulaması:** [Google Play'de Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Sorumluluk reddi:** EarCheck yalnızca eğlence amaçlı bir oyundur. Tıbbi bir test DEĞİLDİR, teşhis DEĞİLDİR ve tıbbi cihaz DEĞİLDİR. İşitme sağlığınızı ölçemez. İşitmenizle ilgili her türlü endişede bir doktora veya işitme uzmanına başvurun.
 

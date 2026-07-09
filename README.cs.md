@@ -148,6 +148,7 @@ Ne. Žádná analytika, žádné trackery, žádný účet, žádný cloud. Št�
 - **Podpora:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **E-mail:** tom@lapnito.cz
 - **Další aplikace pro iOS:** [Lapnito v App Store](https://apps.apple.com/us/developer/id1588955203)
+- **Další aplikace pro Android:** [Lapnito na Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Upozornění:** EarCheck je hra určená výhradně pro zábavu. NENÍ to lékařský test, NENÍ to diagnóza a NENÍ to zdravotnický prostředek. Nedokáže změřit zdraví vašeho sluchu. Při jakýchkoli obavách o sluch se obraťte na lékaře nebo ušního specialistu.
 

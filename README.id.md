@@ -148,6 +148,7 @@ Tidak. Tanpa analitik, tanpa pelacak, tanpa akun, tanpa cloud. Label App Store: 
 - **Dukungan:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **Email:** tom@lapnito.cz
 - **Aplikasi iOS lainnya:** [Lapnito di App Store](https://apps.apple.com/us/developer/id1588955203)
+- **Aplikasi Android lainnya:** [Lapnito di Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Sanggahan:** EarCheck adalah game semata-mata untuk hiburan. BUKAN tes medis, BUKAN diagnosis, dan BUKAN alat kesehatan. Tidak dapat mengukur kesehatan pendengaran Anda. Untuk kekhawatiran apa pun tentang pendengaran, konsultasikan dengan dokter atau spesialis pendengaran.
 
