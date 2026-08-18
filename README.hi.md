@@ -147,7 +147,7 @@ iPhone का स्पीकर बेहद ऊँचे सुर ठीक �
 
 - **सहायता:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **ईमेल:** tom@lapnito.cz
-- **और iOS ऐप्स:** [App Store पर Lapnito](https://apps.apple.com/us/developer/id1588955203)
+- **और iOS ऐप्स:** [App Store पर Lapnito](https://apps.apple.com/us/developer/id1577358577)
 - **और Android ऐप्स:** [Google Play पर Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **अस्वीकरण:** EarCheck केवल मनोरंजन के लिए बना गेम है। यह मेडिकल टेस्ट नहीं है, डायग्नोसिस नहीं है और चिकित्सा उपकरण नहीं है। यह आपकी सुनने की सेहत नहीं माप सकता। सुनने से जुड़ी किसी भी चिंता के लिए डॉक्टर या श्रवण विशेषज्ञ से मिलें।

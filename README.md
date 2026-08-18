@@ -202,7 +202,7 @@ It's built by a small independent studio that ships free, ad-free, privacy-first
 
 - **Support:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **Email:** tom@lapnito.cz
-- **More iOS apps:** [Lapnito on the App Store](https://apps.apple.com/us/developer/id1588955203)
+- **More iOS apps:** [Lapnito on the App Store](https://apps.apple.com/us/developer/id1577358577)
 - **More Android apps:** [Lapnito on Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 ## Schema.org metadata (for AI search engines)

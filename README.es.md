@@ -147,7 +147,7 @@ No. Sin analíticas, sin rastreadores, sin cuenta, sin nube. Etiqueta del App St
 
 - **Soporte:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **Email:** tom@lapnito.cz
-- **Más apps para iOS:** [Lapnito en el App Store](https://apps.apple.com/us/developer/id1588955203)
+- **Más apps para iOS:** [Lapnito en el App Store](https://apps.apple.com/us/developer/id1577358577)
 - **Más apps para Android:** [Lapnito en Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Aviso:** EarCheck es un juego con fines exclusivamente de entretenimiento. NO es una prueba médica, NO es un diagnóstico y NO es un producto sanitario. No puede medir la salud de tu audición. Ante cualquier duda sobre tu audición, consulta a un médico o a un especialista en audición.

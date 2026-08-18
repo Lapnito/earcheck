@@ -147,7 +147,7 @@ Nee. Geen analytics, geen trackers, geen account, geen cloud. App Store-label: "
 
 - **Ondersteuning:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **E-mail:** tom@lapnito.cz
-- **Meer iOS-apps:** [Lapnito in de App Store](https://apps.apple.com/us/developer/id1588955203)
+- **Meer iOS-apps:** [Lapnito in de App Store](https://apps.apple.com/us/developer/id1577358577)
 - **Meer Android-apps:** [Lapnito op Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Disclaimer:** EarCheck is een spel dat uitsluitend voor vermaak bedoeld is. Het is GEEN medische test, GEEN diagnose en GEEN medisch hulpmiddel. Het kan de gezondheid van je gehoor niet meten. Raadpleeg bij zorgen over je gehoor een arts of gehoorspecialist.

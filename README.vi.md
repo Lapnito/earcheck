@@ -147,7 +147,7 @@ Không. Không phân tích, không trình theo dõi, không tài khoản, không
 
 - **Hỗ trợ:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **Email:** tom@lapnito.cz
-- **Các ứng dụng iOS khác:** [Lapnito trên App Store](https://apps.apple.com/us/developer/id1588955203)
+- **Các ứng dụng iOS khác:** [Lapnito trên App Store](https://apps.apple.com/us/developer/id1577358577)
 - **Các ứng dụng Android khác:** [Lapnito trên Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **Miễn trừ trách nhiệm:** EarCheck là trò chơi chỉ nhằm mục đích giải trí. KHÔNG phải xét nghiệm y khoa, KHÔNG phải chẩn đoán và KHÔNG phải thiết bị y tế. Ứng dụng không thể đo lường sức khỏe thính giác của bạn. Với bất kỳ lo lắng nào về thính giác, hãy tham khảo ý kiến bác sĩ hoặc chuyên gia thính học.

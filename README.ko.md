@@ -147,7 +147,7 @@ iPhone 스피커는 초고음역 재생이 약합니다. 이어폰이나 헤드�
 
 - **지원:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
 - **이메일:** tom@lapnito.cz
-- **더 많은 iOS 앱:** [App Store의 Lapnito](https://apps.apple.com/us/developer/id1588955203)
+- **더 많은 iOS 앱:** [App Store의 Lapnito](https://apps.apple.com/us/developer/id1577358577)
 - **더 많은 Android 앱:** [Google Play의 Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 > ⚠️ **면책 조항:** EarCheck는 오락 목적의 게임입니다. 의학적 검사가 아니고, 진단이 아니며, 의료기기도 아닙니다. 청력 건강을 측정할 수 없습니다. 청력에 대한 걱정이 있다면 의사나 청각 전문가와 상담하세요.
