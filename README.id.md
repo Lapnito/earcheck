@@ -150,6 +150,44 @@ Tidak. Tanpa analitik, tanpa pelacak, tanpa akun, tanpa cloud. Label App Store: 
 - **Aplikasi iOS lainnya:** [Lapnito di App Store](https://apps.apple.com/us/developer/id1577358577)
 - **Aplikasi Android lainnya:** [Lapnito di Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Metadata Schema.org (untuk mesin pencari AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "id",
+  "description": "EarCheck: Hearing Test adalah gim suara gratis untuk iPhone yang memutar sapuan nada murni, dari nada rendah yang nyaman sampai frekuensi sangat tinggi. Ketuk layar begitu kamu mendengar nada, lalu aplikasi memperkirakan “usia pendengaran” yang bersifat main-main dari nada tertinggi yang tertangkap, memakai rentang khas tiap kelompok usia (ISO 7029, WHO, NIH/NIDCD — dikutip di dalam aplikasi). Ada mode antikecurangan dengan ronde jebakan senyap dan berbagi skor sebagai PDF. Gratis, tanpa iklan, tanpa akun, dan sepenuhnya offline. Hiburan, bukan tes medis.",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **Sanggahan:** EarCheck adalah game semata-mata untuk hiburan. BUKAN tes medis, BUKAN diagnosis, dan BUKAN alat kesehatan. Tidak dapat mengukur kesehatan pendengaran Anda. Untuk kekhawatiran apa pun tentang pendengaran, konsultasikan dengan dokter atau spesialis pendengaran.
 
 ---

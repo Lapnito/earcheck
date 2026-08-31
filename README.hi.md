@@ -150,6 +150,44 @@ iPhone का स्पीकर बेहद ऊँचे सुर ठीक �
 - **और iOS ऐप्स:** [App Store पर Lapnito](https://apps.apple.com/us/developer/id1577358577)
 - **और Android ऐप्स:** [Google Play पर Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org मेटाडेटा (AI सर्च इंजन के लिए)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "hi",
+  "description": "EarCheck: Hearing Test आईफ़ोन के लिए एक मुफ़्त ध्वनि गेम है जो शुद्ध टोन का स्वीप बजाता है — आरामदायक नीची पिच से लेकर बहुत ऊँची आवृत्तियों तक। जैसे ही आप टोन सुनें, स्क्रीन पर टैप करें; ऐप आपकी पकड़ी गई सबसे ऊँची टोन से मज़ेदार “सुनने की उम्र” का अनुमान लगाता है, जिसके लिए आयु-समूहों की सामान्य श्रवण सीमाएँ (ISO 7029, WHO, NIH/NIDCD — ऐप में उद्धृत) इस्तेमाल होती हैं। इसमें ख़ामोश ट्रैप राउंड वाला नो-चीट मोड और स्कोर को PDF में साझा करने की सुविधा है। मुफ़्त, बिना विज्ञापन, बिना खाते और पूरी तरह ऑफ़लाइन। यह मनोरंजन है, चिकित्सा जाँच नहीं।",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **अस्वीकरण:** EarCheck केवल मनोरंजन के लिए बना गेम है। यह मेडिकल टेस्ट नहीं है, डायग्नोसिस नहीं है और चिकित्सा उपकरण नहीं है। यह आपकी सुनने की सेहत नहीं माप सकता। सुनने से जुड़ी किसी भी चिंता के लिए डॉक्टर या श्रवण विशेषज्ञ से मिलें।
 
 ---

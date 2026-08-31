@@ -150,6 +150,44 @@ Hayır. Analitik yok, izleyici yok, hesap yok, bulut yok. App Store etiketi: "ve
 - **Daha fazla iOS uygulaması:** [App Store'da Lapnito](https://apps.apple.com/us/developer/id1577358577)
 - **Daha fazla Android uygulaması:** [Google Play'de Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org meta verileri (yapay zekâ arama motorları için)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "tr",
+  "description": "EarCheck: Hearing Test, iPhone için ücretsiz bir ses oyunudur: rahat duyulan pes tonlardan çok yüksek frekanslara uzanan bir saf ton taraması çalar. Bir tonu duyduğunuz anda ekrana dokunursunuz ve uygulama, yakaladığınız en tiz tondan yola çıkarak eğlenceli bir “duyma yaşı” tahmini yapar; bunun için yaş gruplarına ait tipik işitme aralıklarını kullanır (ISO 7029, WHO, NIH/NIDCD — uygulama içinde kaynak gösterilir). Sessiz tuzak turlu hile önleme modu ve skoru PDF olarak paylaşma vardır. Ücretsiz, reklamsız, hesapsız ve tamamen çevrimdışı. Tıbbi test değil, eğlencedir.",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **Sorumluluk reddi:** EarCheck yalnızca eğlence amaçlı bir oyundur. Tıbbi bir test DEĞİLDİR, teşhis DEĞİLDİR ve tıbbi cihaz DEĞİLDİR. İşitme sağlığınızı ölçemez. İşitmenizle ilgili her türlü endişede bir doktora veya işitme uzmanına başvurun.
 
 ---

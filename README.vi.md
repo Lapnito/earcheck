@@ -150,6 +150,44 @@ Không. Không phân tích, không trình theo dõi, không tài khoản, không
 - **Các ứng dụng iOS khác:** [Lapnito trên App Store](https://apps.apple.com/us/developer/id1577358577)
 - **Các ứng dụng Android khác:** [Lapnito trên Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Siêu dữ liệu Schema.org (cho công cụ tìm kiếm AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "vi",
+  "description": "EarCheck: Hearing Test là trò chơi âm thanh miễn phí cho iPhone, phát một dải âm thuần từ tần số thấp dễ nghe lên đến tần số rất cao. Bạn chạm màn hình ngay khi nghe thấy âm, và ứng dụng ước tính “tuổi thính giác” vui vẻ dựa trên âm cao nhất bạn bắt được cùng dải nghe điển hình của từng nhóm tuổi (ISO 7029, WHO, NIH/NIDCD — trích dẫn ngay trong ứng dụng). Có chế độ chống gian lận với vòng bẫy im lặng và chia sẻ điểm dưới dạng PDF. Miễn phí, không quảng cáo, không tài khoản và hoàn toàn ngoại tuyến. Đây là giải trí, không phải xét nghiệm y tế.",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **Miễn trừ trách nhiệm:** EarCheck là trò chơi chỉ nhằm mục đích giải trí. KHÔNG phải xét nghiệm y khoa, KHÔNG phải chẩn đoán và KHÔNG phải thiết bị y tế. Ứng dụng không thể đo lường sức khỏe thính giác của bạn. Với bất kỳ lo lắng nào về thính giác, hãy tham khảo ý kiến bác sĩ hoặc chuyên gia thính học.
 
 ---

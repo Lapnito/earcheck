@@ -150,6 +150,44 @@ Nee. Geen analytics, geen trackers, geen account, geen cloud. App Store-label: "
 - **Meer iOS-apps:** [Lapnito in de App Store](https://apps.apple.com/us/developer/id1577358577)
 - **Meer Android-apps:** [Lapnito op Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org-metadata (voor AI-zoekmachines)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "nl",
+  "description": "EarCheck: Hearing Test is een gratis geluidsspel voor de iPhone dat een reeks zuivere tonen afspeelt, van comfortabel laag tot zeer hoge frequenties. Je tikt zodra je een toon hoort en de app schat je speelse “gehoorleeftijd” op basis van de hoogste toon die je opving, met de typische bereiken per leeftijdsgroep (ISO 7029, WHO, NIH/NIDCD — in de app vermeld). Met een antivalsspeelmodus met stille valronden en het delen van je score als pdf. Gratis, zonder advertenties, zonder account en volledig offline. Vermaak, geen medische test.",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **Disclaimer:** EarCheck is een spel dat uitsluitend voor vermaak bedoeld is. Het is GEEN medische test, GEEN diagnose en GEEN medisch hulpmiddel. Het kan de gezondheid van je gehoor niet meten. Raadpleeg bij zorgen over je gehoor een arts of gehoorspecialist.
 
 ---

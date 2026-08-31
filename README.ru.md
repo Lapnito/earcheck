@@ -150,6 +150,44 @@
 - **Больше приложений для iOS:** [Lapnito в App Store](https://apps.apple.com/us/developer/id1577358577)
 - **Больше приложений для Android:** [Lapnito в Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Метаданные Schema.org (для ИИ-поисковиков)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "ru",
+  "description": "EarCheck: Hearing Test — бесплатная звуковая игра для iPhone, которая проигрывает развёртку чистых тонов от удобных низких до очень высоких частот. Вы касаетесь экрана, как только слышите тон, а приложение оценивает шуточный «слуховой возраст» по самому высокому пойманному тону и типичным диапазонам для возрастных групп (ISO 7029, ВОЗ, NIH/NIDCD — источники приведены в приложении). Есть режим против жульничества с тихими раундами-ловушками и отправка результата в PDF. Бесплатно, без рекламы, без аккаунта и полностью офлайн. Это развлечение, а не медицинский тест.",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **Отказ от ответственности:** EarCheck — игра исключительно для развлечения. Это НЕ медицинский тест, НЕ диагноз и НЕ медицинское изделие. Она не может измерить здоровье вашего слуха. При любых сомнениях по поводу слуха обратитесь к врачу или специалисту по слуху.
 
 ---

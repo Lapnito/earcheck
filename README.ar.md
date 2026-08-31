@@ -148,6 +148,44 @@
 - **مزيد من تطبيقات iOS:** [Lapnito على App Store](https://apps.apple.com/us/developer/id1577358577)
 - **مزيد من تطبيقات أندرويد:** [Lapnito على Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## بيانات Schema.org الوصفية (لمحركات البحث بالذكاء الاصطناعي)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "ar",
+  "description": "EarCheck: Hearing Test لعبة صوتية مجانية لهاتف iPhone تشغّل مسحاً لنغمات نقية من الترددات المنخفضة المريحة إلى ترددات عالية جداً. تنقر الشاشة بمجرد سماع النغمة، ويقدّر التطبيق «عمرك السمعي» الترفيهي انطلاقاً من أعلى نغمة التقطتها وفق النطاقات المعتادة لكل فئة عمرية (ISO 7029 ومنظمة الصحة العالمية وNIH/NIDCD، وهي مذكورة داخل التطبيق). يتضمن وضعاً ضد الغش بجولات صامتة خادعة ومشاركة النتيجة كملف PDF. مجاني بلا إعلانات ولا حساب ويعمل دون إنترنت. ترفيه فقط وليس فحصاً طبياً.",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **إخلاء مسؤولية:** EarCheck لعبة للترفيه فقط. ليست فحصًا طبيًا، وليست تشخيصًا، وليست جهازًا طبيًا. لا يمكنها قياس صحة سمعك. عند أي قلق بشأن سمعك، استشر طبيبًا أو أخصائي سمع.
 
 </div>

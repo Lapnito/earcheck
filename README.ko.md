@@ -150,6 +150,44 @@ iPhone 스피커는 초고음역 재생이 약합니다. 이어폰이나 헤드�
 - **더 많은 iOS 앱:** [App Store의 Lapnito](https://apps.apple.com/us/developer/id1577358577)
 - **더 많은 Android 앱:** [Google Play의 Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+## Schema.org 메타데이터 (AI 검색 엔진용)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "EarCheck: Hearing Test",
+  "inLanguage": "ko",
+  "description": "EarCheck: Hearing Test는 아이폰용 무료 사운드 게임입니다. 편안한 저음부터 아주 높은 주파수까지 순음을 훑어 재생하며, 소리가 들리는 순간 화면을 탭하면 됩니다. 앱은 당신이 잡아낸 가장 높은 음을 연령대별 일반적인 가청 범위(ISO 7029, WHO, NIH/NIDCD — 앱 안에 출처 표기)와 대조해 재미있는 ‘청력 나이’를 추정합니다. 무음 함정 라운드가 섞인 부정행위 방지 모드와 점수 PDF 공유를 지원합니다. 무료, 광고 없음, 계정 불필요, 완전 오프라인. 의학 검사가 아니라 오락입니다.",
+  "operatingSystem": "iOS 16.0",
+  "applicationCategory": "EntertainmentApplication",
+  "applicationSubCategory": "EntertainmentGame",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "softwareVersion": "1.0",
+  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
+  "featureList": [
+    "Playful tone-sweep sound game from low to very high frequencies",
+    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
+    "No-cheat mode with silent trap rounds",
+    "Share score as PDF",
+    "Free forever, no ads, no in-app purchases",
+    "No account, fully offline",
+    "App Store privacy label: Data Not Collected",
+    "20 languages"
+  ],
+  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+}
+```
+
 > ⚠️ **면책 조항:** EarCheck는 오락 목적의 게임입니다. 의학적 검사가 아니고, 진단이 아니며, 의료기기도 아닙니다. 청력 건강을 측정할 수 없습니다. 청력에 대한 걱정이 있다면 의사나 청각 전문가와 상담하세요.
 
 ---
