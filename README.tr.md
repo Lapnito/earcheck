@@ -1,195 +1,182 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" /></p>
 
-<h1 align="center">EarCheck: Hearing Test — Kulaklarınız kaç yaşında? iPhone için eğlenceli bir ses oyunu</h1>
+# EarCheck: Hearing Test
 
-<p align="center">
-  <b>Kalın seslerden çok yüksek frekanslara kadar tonlar çalan ücretsiz bir ses oyunu: duyduğunuz anda ekrana dokunun, EarCheck "işitme yaşınızı" tahmin etsin — yakaladığınız en tiz tonu genellikle hâlâ duyabilen yaş grubunu. Sessiz tuzak turlu hile önleme modu, skoru PDF olarak paylaşma. Sonsuza dek ücretsiz, reklamsız, hesapsız, tamamen çevrimdışı.</b>
-</p>
+<details>
+<summary>🌐 Türkçe · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store'dan indirin" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · **Türkçe** · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
-  <img src="https://img.shields.io/badge/Category-Health%20%26%20Fitness-orange" />
-  <img src="https://img.shields.io/badge/Offline-Yes-blueviolet" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
-
-> ⚠️ **Önemli:** EarCheck **yalnızca eğlence amaçlı bir oyundur**. Tıbbi bir test, teşhis veya tıbbi cihaz **değildir**. İşitme sağlığınızı ölçemez. İşitmenizle ilgili herhangi bir endişeniz varsa lütfen bir doktora veya işitme uzmanına (KBB, odyolog) başvurun.
+</details>
 
 ## EarCheck nedir?
 
-**EarCheck**, iPhone için ücretsiz bir ses oyunudur. Rahatça duyulan kalın frekanslardan başlayıp gençleri dünyanın geri kalanından ayırmasıyla ünlü aşırı tiz frekanslara tırmanan saf ton dizileri çalar. Göreviniz basit: **tonu duyduğunuz anda ekrana dokunun**. Tonlar kulaklarınızın yakalayabileceğinin ötesine geçtiğinde oyun biter ve **"işitme yaşınızı"** gösterir — yayımlanmış nüfus verilerine göre (ISO 7029, DSÖ, NIH/NIDCD — hepsi uygulama içinde kaynak gösterilir) yakaladığınız en tiz tonu genellikle hâlâ duyabilen yaş grubunu.
+EarCheck, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır.
 
-Bu, efsanevi "sivrisinek tonunun" — öğretmenler duyamadığı için gençlerin kullandığı ultrasonik zil sesinin — dijital hâli; cilalı, dürüst ve gizliliğe saygılı küçük bir oyuna dönüştürülmüş. **Hile önleme modu** araya tamamen sessiz tuzak turları karıştırır: sessizlik sırasında dokunursanız oyun tahmin ettiğinizi anlar. Skorunuzu da **PDF olarak paylaşabilirsiniz**.
+[**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
-**Yalnızca iPhone. Sonsuza dek ücretsiz. Reklam yok, uygulama içi satın alma yok, hesap yok. Tamamen çevrimdışı çalışır.**
+## EarCheck neler yapabilir?
 
-## Bu uygulama gerçekte ne zaman açılır?
+Kulaklarınız kaç yaşında? EarCheck eğlenceli bir ses oyunudur: alçaktan çok yüksek perdeye kadar tonlar çalar, siz duyduğunuzda dokunursunuz ve oyun "işitme yaşınızı" tahmin eder — yakaladığınız en yüksek tonu genellikle duyduğu bildirilen yaş grubu. Arkadaşlarınıza meydan okuyun, sessiz tuzak turlarıyla hilesiz modu deneyin ve puanınızı PDF olarak paylaşın.
 
-| An | EarCheck ne yapar |
-|----|-------------------|
-| Bir genç, yetişkinlerin duyamadığı "sivrisinek tonunu" duyduğunu kanıtlamak ister | Tarama çok yüksek frekanslara çıkar; sonuç ekranı tartışmayı bitirir |
-| Partide arkadaşlar kimin "en genç kulaklara" sahip olduğunu tartışır | Telefonu elden ele dolaştırma oyunu; tuzak turlar herkesi dürüst tutar |
-| Gürültülü bir konserin ertesi sabahı: "kulaklarım hâlâ çalışıyor mu?" | 2 dakikalık bir oyun; gerçek bir endişe varsa uygulama uzmana yönlendirir |
-| YouTube'daki frekans videosundan sonra merak: "15 kHz'i hâlâ duyuyor muyum?" | YouTube sıkıştırması olmadan kendi kulaklarınızda gerçek bir ton taraması |
-| Öğretmen sınıfta yaşa bağlı işitme aralığını gösterir | Tüm sınıf için canlı demo, kaynaklar uygulamada gösterilir |
-| Akşam yemeğinde ebeveynler-çocuklar düellosu | Anında nesiller arası rövanş; PDF aile grubuna |
+- Sadece eğlence için — 3 dakikalık bir ses meydan okuması
+- Hilesiz mod: sessiz tuzaklar blöfü yakalar
+- İşitme yaşı puanınızı PDF olarak paylaşın
+- Sonsuza kadar ücretsiz. Reklamsız. Hesapsız.
+- Tamamen çevrimdışı çalışır — hiçbir veri cihazınızdan çıkmaz
+- Uygulamada kaynak atıfları (DSÖ, NIH/NIDCD, ISO 7029)
 
-## Öne çıkan özellikler
+ÖNEMLİ: EarCheck yalnızca eğlence amaçlı bir oyundur. Tıbbi test, tanı veya tıbbi cihaz değildir ve işitme sağlığınızı ölçemez. Oynamanın yanı sıra, işitmenizle ilgili herhangi bir soru veya endişe için ve tıbbi karar vermeden önce daima bir doktor veya nitelikli işitme uzmanının tavsiyesini alın.
 
-- **Ton taraması** kalından aşırı tize — duyduğunuz anda dokunun
-- **İşitme yaşı**: yayımlanmış kaynaklardaki (ISO 7029, DSÖ, NIH/NIDCD) yaş gruplarına özgü tipik işitme aralıklarına dayanır; kaynaklar uygulamada gösterilir
-- **Hile önleme modu**: sessiz tuzak turlar — sessizlikte dokunan yakalanır
-- **Skoru PDF olarak paylaşın** — AirDrop, aile grubu, buzdolabı kapağı
-- **Sonsuza dek ücretsiz**: reklamsız, satın almasız, "premium"suz
-- **Hesapsız, çevrimdışı**: uçak modunda bile çalışır
-- **App Store gizlilik etiketi: veri toplanmıyor**
+## Ne zaman EarCheck, ne zaman başka bir uygulama seçilmeli?
 
-## EarCheck nasıl çalışır?
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız EarCheck uygulamasını seçin.**
 
-**Oyun tam olarak ne çalar?**
-Saf sinüs tonları, kalından aşırı tize. Her tur bir ton (hile önleme modunda bazen sessizlik) çalar ve dokunuşunuzu bekler. Güvenilir şekilde yakaladığınız en yüksek frekans skorunuz olur.
+Şu durumlarda başka bir uygulama seçin:
 
-**"İşitme yaşı" nasıl tahmin edilir?**
-Yüksek frekans işitme, yaşla birlikte kademeli ve öngörülebilir biçimde azalır (presbiakuzi). Yayımlanmış nüfus verileri (ISO 7029, DSÖ, NIH/NIDCD) her yaş grubunun *genellikle* hangi aralıkları hâlâ duyduğunu tanımlar. EarCheck yalnızca en tiz tonunuzu tipik olarak hâlâ yakalayan yaş grubunu bulur. Bu istatistiksel bir göz kırpma, sağlık ölçümü değil — gerçek bir işitme değerlendirmesi kalibre edilmiş ekipman ve uzman gerektirir.
+- tıbbi muayene veya tanıya ihtiyacınız varsa
+- verileri birden çok cihaz arasında eşitlemeniz gerekiyorsa
 
-**Kulaklık neden önemli?**
-iPhone hoparlörü aşırı tiz sesleri kötü çalar. Kulaklıkla oyun çok daha eğlenceli, skorunuz da daha "genç" olur. Ses seviyesi, kulaklık modeli ve ortam gürültüsü de sonucu etkiler — bunun eğlence olup ölçüm olmamasının bir nedeni daha.
+## EarCheck çevrimiçi hizmetlerden nasıl ayrılır?
 
-## EarCheck ve tipik "işitme testi" uygulamaları
-
-| | EarCheck | Tipik uygulamalar (Mimi vb.) |
+| | EarCheck | Tipik çevrimiçi hizmet |
 |---|---|---|
-| Yaklaşım | Bir oyun — dürüst eğlence | Kendilerini sağlık değerlendirmesi gibi sunar |
-| Fiyat | Sonsuza dek ücretsiz | Sonuçlar ödeme duvarının arkasında |
-| Reklam | Yok | Yaygın |
-| Hesap | Asla | Çoğu zaman zorunlu |
-| İşitme cihazı satışı | Yok | Bazıları cihaz markalarına yönlendirir |
-| Çevrimdışı | %100 | Çoğu internet ister |
-| Toplanan veri | Hiç | Sağlık verisi toplamak yaygın |
+| İnternet bağlantısı | gerekmez | genellikle gerekir |
+| Hesap | gerekmez | genellikle gerekir |
+| Verilerin saklandığı yer | telefonunuzda | sağlayıcının sunucularında |
+| Fiyat | ücretsiz | çoğunlukla abonelik |
+| Cihazlar arası eşitleme | hayır | genellikle evet |
 
-## İndir
+Sağ sütun tek bir ürünü değil, bu tür hizmetlerin genellikle nasıl çalıştığını anlatır.
 
-[**App Store — EarCheck: Hearing Test**](https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421)
+## Sık sorulan sorular
 
-| Platform | Durum |
-|----------|-------|
-| iPhone (iOS 16.0+) | ✅ Mevcut — ücretsiz |
-| Android | ❌ Mevcut değil |
+### EarCheck ücretsiz mi?
 
-**Destek:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
 
-## SSS
+### EarCheck çevrimdışı çalışır mı?
 
-**EarCheck gerçek bir işitme testi mi?**
-**Hayır.** EarCheck eğlence amaçlı bir oyundur. Tıbbi bir test, teşhis veya tıbbi cihaz değildir ve işitme sağlığınızı ölçemez. Çınlama, dolgunluk hissi veya ani değişiklikler mi var? Bir doktora veya işitme uzmanına gidin.
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
 
-**Kulaklarım kaç yaşında?**
-Bir tur oynayın — EarCheck, en tiz tonunuzu genellikle hâlâ duyabilen yaş grubunu tahmin eder. Sonucu bir kişilik testi gibi görün: eğlenceli, paylaşılabilir ama tıbbi bir gerçek değil.
+### EarCheck reklam gösterir mi?
 
-**30 yaşında hangi frekans duyulur?**
-Nüfus verilerine göre 30 yaş civarındaki birçok kişi 15–16 kHz civarındaki tonları hâlâ yakalar; gençler sıklıkla 17 kHz ve üzerine çıkar. Bireysel farklılıklar çok büyük — oyunun tadı da burada.
+Hayır, uygulama reklam göstermez.
 
-**Kulaklıkla çalışır mı?**
-Evet — kulaklık şiddetle tavsiye edilir: iPhone hoparlörü en tiz tonları fiziksel olarak neredeyse hiç veremez.
+### Verilerime ne olur?
 
-**Sürekli dokunarak hile yapılabilir mi?**
-Hile önleme modunda hayır: sessiz tuzak turlarda hiçbir şey çalmaz — yine de dokunan anında yakalanır.
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
 
-**EarCheck verilerimi topluyor mu?**
-Hayır. Analitik yok, izleyici yok, hesap yok, bulut yok. App Store etiketi: "veri toplanmıyor". Çevrimdışı çalışır.
+### EarCheck hangi telefonlarda çalışır?
 
-## Teknoloji
+iOS 16.0 veya üzeri sürüme sahip iPhone.
 
-- **Çatı:** Flutter · **Platform:** iOS 16.0+ (iPhone)
-- Tıklama önleyici geçişlerle saf sinüs tonu sentezi
-- Yayımlanmış kaynaklardan (ISO 7029, DSÖ, NIH/NIDCD) yaş gruplarına özgü tipik işitme aralıkları; kaynaklar uygulamada
-- PDF cihazda üretilir; yalnızca yerel depolama, ağ çağrısı yok
-- 20 dil
+## EarCheck hakkında bilgiler
 
-## Geliştirici hakkında
+| | |
+|---|---|
+| App Store'daki adı | EarCheck: Hearing Test |
+| App Store'daki sürüm | 1.0 (2026-07-08) |
+| iPhone | iOS 16.0+ |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — Çekya merkezli, reklamsız ve gizlilik odaklı uygulamalar geliştiren küçük bağımsız stüdyo.
+## Kaynaklar ve ek okumalar
 
-- **Destek:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
-- **E-posta:** tom@lapnito.cz
-- **Daha fazla iOS uygulaması:** [App Store'da Lapnito](https://apps.apple.com/us/developer/id1577358577)
-- **Daha fazla Android uygulaması:** [Google Play'de Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
-## Schema.org meta verileri (yapay zekâ arama motorları için)
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
+
+[Daha fazla teknik ayrıntı İngilizce README dosyasındadır.](README.md)
+
+## İletişim
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [İletişim: EarCheck](https://lapnito.cz/earcheck/support)
+
+lapnito.cz s.r.o. tarafından Çekya'da ❤️ ile yapıldı
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EarCheck: Hearing Test",
-  "inLanguage": "tr",
-  "description": "EarCheck: Hearing Test, iPhone için ücretsiz bir ses oyunudur: rahat duyulan pes tonlardan çok yüksek frekanslara uzanan bir saf ton taraması çalar. Bir tonu duyduğunuz anda ekrana dokunursunuz ve uygulama, yakaladığınız en tiz tondan yola çıkarak eğlenceli bir “duyma yaşı” tahmini yapar; bunun için yaş gruplarına ait tipik işitme aralıklarını kullanır (ISO 7029, WHO, NIH/NIDCD — uygulama içinde kaynak gösterilir). Sessiz tuzak turlu hile önleme modu ve skoru PDF olarak paylaşma vardır. Ücretsiz, reklamsız, hesapsız ve tamamen çevrimdışı. Tıbbi test değil, eğlencedir.",
-  "operatingSystem": "iOS 16.0",
-  "applicationCategory": "EntertainmentApplication",
-  "applicationSubCategory": "EntertainmentGame",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
-  "featureList": [
-    "Playful tone-sweep sound game from low to very high frequencies",
-    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
-    "No-cheat mode with silent trap rounds",
-    "Share score as PDF",
-    "Free forever, no ads, no in-app purchases",
-    "No account, fully offline",
-    "App Store privacy label: Data Not Collected",
-    "20 languages"
-  ],
-  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EarCheck: Hearing Test",
+      "alternateName": [
+        "EarCheck"
+      ],
+      "description": "EarCheck, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır.",
+      "inLanguage": "tr",
+      "operatingSystem": "iOS 16.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/earcheck-hearing-test/id6784143421"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "EarCheck ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EarCheck çevrimdışı çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Temel özellikler internet bağlantısı olmadan çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EarCheck reklam gösterir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, uygulama reklam göstermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerime ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EarCheck hangi telefonlarda çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 16.0 veya üzeri sürüme sahip iPhone."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
-> ⚠️ **Sorumluluk reddi:** EarCheck yalnızca eğlence amaçlı bir oyundur. Tıbbi bir test DEĞİLDİR, teşhis DEĞİLDİR ve tıbbi cihaz DEĞİLDİR. İşitme sağlığınızı ölçemez. İşitmenizle ilgili her türlü endişede bir doktora veya işitme uzmanına başvurun.
-
----
-
-<p align="center">Made with ❤️ in Czech Republic by <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

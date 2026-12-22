@@ -1,195 +1,182 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" /></p>
 
-<h1 align="center">EarCheck: Hearing Test — आपके कानों की उम्र कितनी है? iPhone के लिए एक मज़ेदार साउंड गेम</h1>
+# EarCheck: Hearing Test
 
-<p align="center">
-  <b>एक मुफ़्त साउंड गेम जो नीचे के सुरों से लेकर बहुत ऊँची फ़्रीक्वेंसी तक टोन बजाता है: सुनते ही स्क्रीन टैप करें, और EarCheck आपकी "सुनने की उम्र" का अनुमान लगाता है — वह आयु वर्ग जो आपके पकड़े गए सबसे ऊँचे टोन को आम तौर पर अब भी सुन पाता है। साइलेंट ट्रैप राउंड वाला नो-चीट मोड, स्कोर PDF में शेयर करें। हमेशा के लिए मुफ़्त, बिना विज्ञापन, बिना अकाउंट, पूरी तरह ऑफ़लाइन।</b>
-</p>
+<details>
+<summary>🌐 हिन्दी · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store से डाउनलोड करें" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
-  <img src="https://img.shields.io/badge/Category-Health%20%26%20Fitness-orange" />
-  <img src="https://img.shields.io/badge/Offline-Yes-blueviolet" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
-
-> ⚠️ **महत्वपूर्ण:** EarCheck **केवल मनोरंजन के लिए बनाया गया एक गेम है**। यह **कोई** मेडिकल टेस्ट, डायग्नोसिस या चिकित्सा उपकरण **नहीं** है। यह आपकी सुनने की सेहत नहीं माप सकता। सुनने से जुड़ी किसी भी चिंता के लिए कृपया डॉक्टर या कान (ENT/ऑडियोलॉजिस्ट) विशेषज्ञ से मिलें।
+</details>
 
 ## EarCheck क्या है?
 
-**EarCheck** iPhone के लिए एक मुफ़्त साउंड गेम है। यह शुद्ध टोन की एक शृंखला बजाता है — आराम से सुनाई देने वाली नीची फ़्रीक्वेंसी से शुरू होकर उन बेहद ऊँची फ़्रीक्वेंसी तक, जो किशोरों को बाकी दुनिया से अलग करने के लिए मशहूर हैं। आपका काम आसान है: **टोन सुनते ही स्क्रीन टैप करें**। जब टोन आपके कानों की पहुँच से ऊपर निकल जाते हैं, गेम खत्म होता है और आपकी **"सुनने की उम्र"** दिखाता है — वह आयु वर्ग जो प्रकाशित जनसंख्या आँकड़ों (ISO 7029, WHO, NIH/NIDCD — सभी स्रोत ऐप में उद्धृत) के अनुसार आपके पकड़े गए सबसे ऊँचे टोन को आम तौर पर अब भी सुनता है।
+EarCheck, चेक डेवलपर lapnito.cz s.r.o. का iPhone के लिए एक मुफ़्त ऐप है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है। ऐप विज्ञापन नहीं दिखाता। आपका डेटा आपके फ़ोन पर ही रहता है।
 
-यह मशहूर "मच्छर टोन" का डिजिटल रूप है — वह अल्ट्रासोनिक रिंगटोन जिसे किशोर इसलिए इस्तेमाल करते थे क्योंकि शिक्षक उसे सुन नहीं पाते थे — जिसे एक सधे हुए, ईमानदार और निजी गेम में बदला गया है। **नो-चीट मोड** बीच-बीच में पूरी तरह मौन ट्रैप राउंड मिलाता है: मौन के दौरान टैप किया, तो गेम समझ जाता है कि आप अंदाज़ा लगा रहे हैं। और स्कोर को **PDF के रूप में शेयर** किया जा सकता है।
+[**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
-**सिर्फ़ iPhone। हमेशा के लिए मुफ़्त। न विज्ञापन, न इन-ऐप खरीदारी, न अकाउंट। पूरी तरह ऑफ़लाइन चलता है।**
+## EarCheck क्या कर सकता है?
 
-## यह ऐप असल में कब खोला जाता है?
+आपके कान कितने साल के हैं? EarCheck एक मज़ेदार ध्वनि खेल है: यह कम से लेकर बहुत ऊंची पिच तक टोन बजाता है, आप सुनने पर टैप करते हैं, और खेल आपकी "श्रवण आयु" का अनुमान लगाता है — वह आयु समूह जो आमतौर पर आपकी पकड़ी हुई सबसे ऊंची टोन सुनता है। दोस्तों को चुनौती दें, मौन जाल राउंड के साथ नो-चीट मोड आज़माएं, और अपना स्कोर PDF के रूप में साझा करें।
 
-| मौक़ा | EarCheck क्या करता है |
-|-------|------------------------|
-| कोई किशोर साबित करना चाहता है कि वह "मच्छर टोन" सुन सकता है जो बड़े नहीं सुन पाते | स्वीप बहुत ऊँची फ़्रीक्वेंसी तक जाता है; रिज़ल्ट स्क्रीन बहस खत्म कर देती है |
-| पार्टी में दोस्त बहस करते हैं कि किसके "कान सबसे जवान" हैं | फ़ोन घुमाओ खेल; ट्रैप राउंड सबको ईमानदार रखते हैं |
-| तेज़ आवाज़ वाले कॉन्सर्ट की अगली सुबह: "मेरे कान अब भी ठीक हैं?" | 2 मिनट का खेल; असली चिंता हो तो ऐप विशेषज्ञ के पास भेजता है |
-| YouTube पर फ़्रीक्वेंसी वीडियो देखने के बाद जिज्ञासा: "क्या मैं अब भी 15 kHz सुनता हूँ?" | YouTube कंप्रेशन के बिना, अपने कानों पर असली टोन स्वीप |
-| शिक्षक कक्षा में उम्र के साथ बदलती सुनने की सीमा दिखाते हैं | पूरी कक्षा के लिए डेमो, ऐप में स्रोत उद्धृत |
-| खाने की मेज़ पर माता-पिता बनाम बच्चे चुनौती | तुरंत पीढ़ियों का मुक़ाबला; PDF सीधे फ़ैमिली ग्रुप में |
+- बस मज़े के लिए — 3-मिनट की ध्वनि चुनौती
+- नो-चीट मोड: मौन जाल राउंड धोखा पकड़ते हैं
+- PDF के रूप में श्रवण आयु स्कोर साझा करें
+- हमेशा के लिए मुफ़्त। कोई विज्ञापन नहीं। कोई खाता नहीं।
+- पूरी तरह ऑफ़्लाइन काम करता है — कोई डेटा कभी आपके डिवाइस से नहीं निकलता
+- एप में स्रोत उद्धृत (WHO, NIH/NIDCD, ISO 7029)
 
-## मुख्य विशेषताएँ
+महत्वपूर्ण: EarCheck केवल मनोरंजन के लिए एक खेल है। यह चिकित्सा परीक्षण, निदान या चिकित्सा उपकरण नहीं है, और यह आपकी श्रवण स्वास्थ्य को माप नहीं सकता। खेलने के अलावा, अपनी सुनने के बारे में किसी भी प्रश्न या चिंता के लिए और कोई चिकित्सा निर्णय लेने से पहले हमेशा डॉक्टर या योग्य श्रवण विशेषज्ञ की सलाह लें।
 
-- **टोन स्वीप** नीचे से बहुत ऊँचे तक — सुनते ही टैप करें
-- **सुनने की उम्र** — प्रकाशित स्रोतों (ISO 7029, WHO, NIH/NIDCD) के आयु-वर्ग अनुसार सामान्य श्रवण दायरों पर आधारित; स्रोत ऐप में उद्धृत
-- **नो-चीट मोड** — साइलेंट ट्रैप राउंड; मौन में टैप करने वाला पकड़ा जाता है
-- **स्कोर PDF में शेयर करें** — AirDrop, फ़ैमिली ग्रुप, फ्रिज पर चिपकाइए
-- **हमेशा के लिए मुफ़्त**: न विज्ञापन, न खरीदारी, न "प्रीमियम"
-- **बिना अकाउंट, ऑफ़लाइन**: एयरप्लेन मोड में भी चलता है
-- **App Store प्राइवेसी लेबल: कोई डेटा एकत्र नहीं**
+## EarCheck कब चुनें और कोई दूसरा ऐप कब?
 
-## EarCheck कैसे काम करता है?
+**अगर आपको मुफ़्त टूल चाहिए जो ऑफ़लाइन और बिना रजिस्ट्रेशन के चले, तो EarCheck चुनें।**
 
-**गेम असल में क्या बजाता है?**
-शुद्ध साइन टोन, नीचे से बहुत ऊँचे तक। हर राउंड एक टोन बजाता है (नो-चीट मोड में कभी-कभी मौन) और आपके टैप का इंतज़ार करता है। जो सबसे ऊँची फ़्रीक्वेंसी आप भरोसे से पकड़ते हैं, वही आपका स्कोर बनती है।
+दूसरा ऐप चुनें अगर:
 
-**"सुनने की उम्र" का अनुमान कैसे लगता है?**
-ऊँची फ़्रीक्वेंसी सुनने की क्षमता उम्र के साथ धीरे-धीरे और अनुमानित ढंग से घटती है (प्रेस्बीक्यूसिस)। प्रकाशित जनसंख्या आँकड़े (ISO 7029, WHO, NIH/NIDCD) बताते हैं कि हर आयु वर्ग *आम तौर पर* कौन-से दायरे अब भी सुनता है। EarCheck बस वह आयु वर्ग खोजता है जो आपके सबसे ऊँचे टोन को आमतौर पर अब भी पकड़ता है। यह एक सांख्यिकीय मज़ाक है, सेहत का मापन नहीं — असली श्रवण जाँच के लिए कैलिब्रेटेड उपकरण और विशेषज्ञ चाहिए।
+- आपको चिकित्सा जाँच या निदान चाहिए
+- आपको कई डिवाइसों के बीच डेटा सिंक करना है
 
-**हेडफ़ोन क्यों मायने रखते हैं?**
-iPhone का स्पीकर बेहद ऊँचे सुर ठीक से नहीं निकाल पाता। हेडफ़ोन के साथ गेम कहीं ज़्यादा मज़ेदार होता है और स्कोर "जवान" आता है। वॉल्यूम, हेडफ़ोन का मॉडल और आस-पास का शोर भी नतीजा बदलते हैं — एक और वजह कि यह मनोरंजन है, मापन नहीं।
+## EarCheck ऑनलाइन सेवाओं से कैसे अलग है?
 
-## EarCheck बनाम आम "हियरिंग टेस्ट" ऐप्स
-
-| | EarCheck | आम ऐप्स (Mimi आदि) |
+| | EarCheck | आम ऑनलाइन सेवा |
 |---|---|---|
-| नज़रिया | एक गेम — साफ़-सुथरा मनोरंजन | खुद को स्वास्थ्य मूल्यांकन बताते हैं |
-| क़ीमत | हमेशा मुफ़्त | नतीजे पेवॉल के पीछे |
-| विज्ञापन | नहीं | आम बात |
-| अकाउंट | कभी नहीं | अक्सर ज़रूरी |
-| हियरिंग एड की बिक्री | नहीं | कुछ ऐप्स ब्रांड्स की ओर धकेलते हैं |
-| ऑफ़लाइन | 100% | अक्सर इंटरनेट चाहिए |
-| डेटा संग्रह | कुछ नहीं | स्वास्थ्य डेटा जुटाना आम है |
+| इंटरनेट कनेक्शन | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| खाता | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| डेटा कहाँ रहता है | आपके फ़ोन पर | सेवा देने वाले के सर्वर पर |
+| कीमत | मुफ़्त | अक्सर सदस्यता |
+| डिवाइसों के बीच सिंक | नहीं | आम तौर पर हाँ |
 
-## डाउनलोड
-
-[**App Store — EarCheck: Hearing Test**](https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421)
-
-| प्लेटफ़ॉर्म | स्थिति |
-|------------|--------|
-| iPhone (iOS 16.0+) | ✅ उपलब्ध — मुफ़्त |
-| Android | ❌ उपलब्ध नहीं |
-
-**सहायता:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
+दायाँ कॉलम बताता है कि ऐसी सेवाएँ आम तौर पर कैसे चलती हैं, किसी एक उत्पाद के बारे में नहीं।
 
 ## अक्सर पूछे जाने वाले सवाल
 
-**क्या EarCheck असली हियरिंग टेस्ट है?**
-**नहीं।** EarCheck मनोरंजन के लिए बना गेम है। यह मेडिकल टेस्ट, डायग्नोसिस या चिकित्सा उपकरण नहीं है और आपकी सुनने की सेहत नहीं माप सकता। कान बजना, भारीपन या अचानक बदलाव महसूस हो? डॉक्टर या श्रवण विशेषज्ञ से मिलें।
+### क्या EarCheck मुफ़्त है?
 
-**मेरे कानों की उम्र कितनी है?**
-एक राउंड खेलिए — EarCheck उस आयु वर्ग का अनुमान लगाता है जो आपके सबसे ऊँचे टोन को आम तौर पर अब भी सुनता है। नतीजे को पर्सनैलिटी क्विज़ की तरह लीजिए: मज़ेदार और शेयर करने लायक, मेडिकल तथ्य नहीं।
+हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।
 
-**30 की उम्र में कौन-सी फ़्रीक्वेंसी सुनाई देती है?**
-जनसंख्या आँकड़ों के अनुसार, 30 के आस-पास के कई लोग 15–16 kHz के आसपास के टोन अब भी पकड़ लेते हैं; किशोर अक्सर 17 kHz और उससे ऊपर पहुँचते हैं। व्यक्तिगत अंतर बहुत बड़ा है — और यही खेल का मज़ा है।
+### क्या EarCheck ऑफ़लाइन चलता है?
 
-**क्या यह हेडफ़ोन के साथ चलता है?**
-हाँ — हेडफ़ोन की पुरज़ोर सलाह है: iPhone का स्पीकर सबसे ऊँचे सुर भौतिक रूप से लगभग निकाल ही नहीं पाता।
+हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।
 
-**क्या लगातार टैप करके धोखा दिया जा सकता है?**
-नो-चीट मोड में नहीं: साइलेंट ट्रैप राउंड में कुछ नहीं बजता — फिर भी टैप किया तो तुरंत पकड़े जाएँगे।
+### क्या EarCheck विज्ञापन दिखाता है?
 
-**क्या EarCheck मेरा डेटा इकट्ठा करता है?**
-नहीं। न एनालिटिक्स, न ट्रैकर, न अकाउंट, न क्लाउड। App Store लेबल: "कोई डेटा एकत्र नहीं"। ऑफ़लाइन चलता है।
+नहीं, ऐप विज्ञापन नहीं दिखाता।
 
-## तकनीक
+### मेरे डेटा का क्या होता है?
 
-- **फ़्रेमवर्क:** Flutter · **प्लेटफ़ॉर्म:** iOS 16.0+ (iPhone)
-- एंटी-क्लिक फ़ेड के साथ शुद्ध साइन टोन सिंथेसिस
-- प्रकाशित स्रोतों (ISO 7029, WHO, NIH/NIDCD) से आयु-वर्ग अनुसार सामान्य श्रवण दायरे; स्रोत ऐप में उद्धृत
-- PDF डिवाइस पर ही बनता है; केवल लोकल स्टोरेज, कोई नेटवर्क कॉल नहीं
-- 20 भाषाएँ
+आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।
 
-## डेवलपर के बारे में
+### EarCheck किन फ़ोनों पर चलता है?
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — चेक गणराज्य का छोटा स्वतंत्र स्टूडियो, जो बिना विज्ञापन वाले, प्राइवेसी-फ़र्स्ट ऐप बनाता है।
+iOS 16.0 या उससे नए वर्शन वाला iPhone।
 
-- **सहायता:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
-- **ईमेल:** tom@lapnito.cz
-- **और iOS ऐप्स:** [App Store पर Lapnito](https://apps.apple.com/us/developer/id1577358577)
-- **और Android ऐप्स:** [Google Play पर Lapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
+## EarCheck के बारे में तथ्य
 
-## Schema.org मेटाडेटा (AI सर्च इंजन के लिए)
+| | |
+|---|---|
+| App Store में नाम | EarCheck: Hearing Test |
+| App Store में वर्शन | 1.0 (2026-07-08) |
+| iPhone | iOS 16.0+ |
+| कीमत | मुफ़्त |
+| डेवलपर | lapnito.cz s.r.o. |
+| तथ्य जाँचने की तारीख | 2026-12-22 |
+
+## स्रोत और आगे पढ़ें
+
+- [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
+
+## डाउनलोड
+
+- [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
+
+[ज़्यादा तकनीकी जानकारी अंग्रेज़ी README में है।](README.md)
+
+## संपर्क
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [संपर्क: EarCheck](https://lapnito.cz/earcheck/support)
+
+lapnito.cz s.r.o. ने चेकिया में ❤️ से बनाया
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EarCheck: Hearing Test",
-  "inLanguage": "hi",
-  "description": "EarCheck: Hearing Test आईफ़ोन के लिए एक मुफ़्त ध्वनि गेम है जो शुद्ध टोन का स्वीप बजाता है — आरामदायक नीची पिच से लेकर बहुत ऊँची आवृत्तियों तक। जैसे ही आप टोन सुनें, स्क्रीन पर टैप करें; ऐप आपकी पकड़ी गई सबसे ऊँची टोन से मज़ेदार “सुनने की उम्र” का अनुमान लगाता है, जिसके लिए आयु-समूहों की सामान्य श्रवण सीमाएँ (ISO 7029, WHO, NIH/NIDCD — ऐप में उद्धृत) इस्तेमाल होती हैं। इसमें ख़ामोश ट्रैप राउंड वाला नो-चीट मोड और स्कोर को PDF में साझा करने की सुविधा है। मुफ़्त, बिना विज्ञापन, बिना खाते और पूरी तरह ऑफ़लाइन। यह मनोरंजन है, चिकित्सा जाँच नहीं।",
-  "operatingSystem": "iOS 16.0",
-  "applicationCategory": "EntertainmentApplication",
-  "applicationSubCategory": "EntertainmentGame",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
-  "featureList": [
-    "Playful tone-sweep sound game from low to very high frequencies",
-    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
-    "No-cheat mode with silent trap rounds",
-    "Share score as PDF",
-    "Free forever, no ads, no in-app purchases",
-    "No account, fully offline",
-    "App Store privacy label: Data Not Collected",
-    "20 languages"
-  ],
-  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EarCheck: Hearing Test",
+      "alternateName": [
+        "EarCheck"
+      ],
+      "description": "EarCheck, चेक डेवलपर lapnito.cz s.r.o. का iPhone के लिए एक मुफ़्त ऐप है।",
+      "inLanguage": "hi",
+      "operatingSystem": "iOS 16.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/earcheck-hearing-test/id6784143421"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या EarCheck मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या EarCheck ऑफ़लाइन चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या EarCheck विज्ञापन दिखाता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, ऐप विज्ञापन नहीं दिखाता।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरे डेटा का क्या होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EarCheck किन फ़ोनों पर चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 16.0 या उससे नए वर्शन वाला iPhone।"
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
-> ⚠️ **अस्वीकरण:** EarCheck केवल मनोरंजन के लिए बना गेम है। यह मेडिकल टेस्ट नहीं है, डायग्नोसिस नहीं है और चिकित्सा उपकरण नहीं है। यह आपकी सुनने की सेहत नहीं माप सकता। सुनने से जुड़ी किसी भी चिंता के लिए डॉक्टर या श्रवण विशेषज्ञ से मिलें।
-
----
-
-<p align="center">Made with ❤️ in Czech Republic by <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

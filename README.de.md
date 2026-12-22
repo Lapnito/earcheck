@@ -1,195 +1,182 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" /></p>
 
-<h1 align="center">EarCheck: Hearing Test — Wie alt sind deine Ohren? Ein verspieltes Klangspiel fürs iPhone</h1>
+# EarCheck: Hearing Test
 
-<p align="center">
-  <b>Ein kostenloses Klangspiel, das Töne von tief bis extrem hoch abspielt: Tippe, sobald du sie hörst, und EarCheck schätzt dein "Hör-Alter" — die Altersgruppe, die den höchsten von dir erwischten Ton typischerweise noch hört. Schummelschutz mit stillen Fangrunden, Punktestand als PDF teilen. Für immer kostenlos, ohne Werbung, ohne Konto, komplett offline.</b>
-</p>
+<details>
+<summary>🌐 Deutsch · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Im App Store laden" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
-  <img src="https://img.shields.io/badge/Category-Health%20%26%20Fitness-orange" />
-  <img src="https://img.shields.io/badge/Offline-Yes-blueviolet" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
-
-> ⚠️ **Wichtig:** EarCheck ist ein **Spiel und dient ausschließlich der Unterhaltung**. Es ist **kein** medizinischer Test, keine Diagnose und kein Medizinprodukt. Es kann deine Hörgesundheit nicht messen. Bei jeglichen Bedenken zu deinem Gehör wende dich bitte an einen Arzt oder HNO-/Hörspezialisten.
+</details>
 
 ## Was ist EarCheck?
 
-**EarCheck** ist ein kostenloses Klangspiel fürs iPhone. Es spielt eine Abfolge reiner Töne — beginnend bei bequem hörbaren tiefen Frequenzen, hinauf in die extremen Höhen, die Teenager berühmt-berüchtigt vom Rest der Welt trennen. Deine Aufgabe: **Tippe auf den Bildschirm, sobald du einen Ton hörst**. Wenn die Töne über das hinausklettern, was deine Ohren erwischen, endet das Spiel und zeigt dein **"Hör-Alter"** — die Altersgruppe, die laut veröffentlichten Bevölkerungsdaten (ISO 7029, WHO, NIH/NIDCD — alle in der App zitiert) den höchsten von dir gehörten Ton typischerweise noch wahrnimmt.
+EarCheck ist eine kostenlose App für iPhone vom tschechischen Entwickler lapnito.cz s.r.o. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe. Die App zeigt keine Werbung. Ihre Daten bleiben auf Ihrem Telefon.
 
-Es ist die digitale Version des legendären "Mückentons" — jenes Ultraschall-Klingeltons, den Teenager benutzten, weil Lehrer ihn nicht hören konnten — als poliertes, ehrliches, privates Spiel. Der **Schummelschutz** mischt komplett stille Fangrunden ein: Wer bei Stille tippt, wird entlarvt. Und den Punktestand kannst du **als PDF teilen**.
+[**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
-**Nur iPhone. Für immer kostenlos. Keine Werbung, keine In-App-Käufe, kein Konto. Funktioniert komplett offline.**
+## Was kann EarCheck?
 
-## Wann öffnet jemand diese App wirklich?
+Wie alt sind deine Ohren? EarCheck ist ein verspieltes Klangspiel: Es spielt Töne von tiefen bis sehr hohen Frequenzen, du tippst, wenn du sie hörst, und das Spiel errät dein „Hör-Alter“ — die Altersgruppe, die typischerweise den höchsten Ton hört, den du erwischt hast. Fordere deine Freunde heraus, probiere den Anti-Cheat-Modus mit stillen Fallen-Runden aus und teile deine Punktzahl als PDF.
 
-| Moment | Was EarCheck macht |
-|--------|--------------------|
-| Ein Teenager will beweisen, dass er den "Mückenton" hört, den Erwachsene nicht hören | Der Sweep reicht bis in sehr hohe Frequenzen; der Ergebnisbildschirm beendet die Debatte |
-| Freunde streiten auf einer Party, wer die "jüngsten Ohren" hat | Handy-Weitergeben-Spiel; stille Fangrunden halten alle ehrlich |
-| Der Morgen nach einem lauten Konzert: "Funktionieren meine Ohren noch?" | Ein 2-Minuten-Spiel; bei echten Sorgen verweist die App an Fachleute |
-| Neugier nach einem Frequenz-Video auf YouTube: "Höre ich noch 15 kHz?" | Echter Tonsweep auf den eigenen Ohren statt komprimiertem YouTube-Audio |
-| Lehrkraft demonstriert im Unterricht den altersabhängigen Hörbereich | Demo für die ganze Klasse, mit in der App zitierten Quellen |
-| Eltern-gegen-Kinder-Duell am Esstisch | Generationen-Revanche; PDF in den Familienchat |
+- Nur zum Spaß — eine 3-minütige Klang-Herausforderung
+- Anti-Cheat-Modus: stille Fallen entlarven Bluffs
+- Teile deine Hör-Alter-Punktzahl als PDF
+- Für immer kostenlos. Keine Werbung. Keine Konten.
+- Funktioniert vollständig offline — keine Daten verlassen dein Gerät
+- Quellen in der App zitiert (WHO, NIH/NIDCD, ISO 7029)
 
-## Hauptfunktionen
+WICHTIG: EarCheck ist ein Spiel ausschließlich zu Unterhaltungszwecken. Es ist kein medizinischer Test, keine Diagnose und kein Medizinprodukt, und es kann deine Hörgesundheit nicht messen. Zusätzlich zum Spielen suche immer den Rat eines Arztes oder qualifizierten Hör-Spezialisten bei Fragen oder Bedenken zu deinem Gehör, und bevor du medizinische Entscheidungen triffst.
 
-- **Tonsweep** von tief bis extrem hoch — tippe, sobald du hörst
-- **Hör-Alter** auf Basis typischer Hörbereiche je Altersgruppe aus veröffentlichten Quellen (ISO 7029, WHO, NIH/NIDCD), in der App zitiert
-- **Schummelschutz** mit stillen Fangrunden — Tippen bei Stille fliegt auf
-- **Punktestand als PDF teilen** — AirDrop, Familienchat, Kühlschrank
-- **Für immer kostenlos** — keine Werbung, keine Käufe, kein "Premium"
-- **Ohne Konto, komplett offline** — funktioniert im Flugmodus
-- **App-Store-Datenschutzlabel: Keine Daten erfasst**
+## Wann ist EarCheck die richtige Wahl, und wann eine andere App?
 
-## Wie funktioniert EarCheck?
+**Wählen Sie EarCheck, wenn Sie ein kostenloses Werkzeug möchten, das offline und ohne Anmeldung funktioniert.**
 
-**Was spielt das Spiel genau ab?**
-Reine Sinustöne, von tief bis extrem hoch. Jede Runde spielt einen Ton (oder im Schummelschutz-Modus manchmal Stille) und wartet auf deinen Tipp. Die höchste zuverlässig erwischte Frequenz ist dein Ergebnis.
+Wählen Sie eine andere App, wenn:
 
-**Wie wird das "Hör-Alter" geschätzt?**
-Das Hochfrequenz-Hören lässt mit dem Alter allmählich und vorhersehbar nach (Presbyakusis). Veröffentlichte Bevölkerungsdaten (ISO 7029, WHO, NIH/NIDCD) beschreiben, welche Frequenzbereiche jede Altersgruppe *typischerweise* noch hört. EarCheck sucht die Altersgruppe, die deinen höchsten Ton typischerweise noch erwischt. Ein statistisches Augenzwinkern, keine Gesundheitsmessung — eine echte Hörprüfung braucht kalibrierte Geräte und Fachleute.
+- Sie eine ärztliche Untersuchung oder Diagnose brauchen
+- Sie Daten zwischen mehreren Geräten synchronisieren müssen
 
-**Warum sind Kopfhörer wichtig?**
-Der iPhone-Lautsprecher gibt extreme Höhen schlecht wieder. Mit Kopfhörern macht das Spiel deutlich mehr Spaß und dein Ergebnis fällt "jünger" aus. Auch Lautstärke, Kopfhörermodell und Umgebungslärm verändern das Ergebnis — ein Grund mehr, warum das Unterhaltung und keine Messung ist.
+## Wie unterscheidet sich EarCheck von Online-Diensten?
 
-## EarCheck vs. typische "Hörtest"-Apps
-
-| | EarCheck | Typische Apps (Mimi usw.) |
+| | EarCheck | Typischer Online-Dienst |
 |---|---|---|
-| Ansatz | Ein Spiel — ehrlicher Spaß | Treten als Gesundheitsbewertung auf |
-| Preis | Für immer kostenlos | Ergebnisse hinter Paywall |
-| Werbung | Keine | Üblich |
-| Konto | Nie | Oft Pflicht |
-| Hörgeräte-Upselling | Keins | Manche leiten zu Hörgeräte-Marken |
-| Offline | 100 % | Oft Internet nötig |
-| Datenerfassung | Keine | Gesundheitsdaten-Sammlung üblich |
+| Internetverbindung | nicht nötig | meist nötig |
+| Konto | nicht nötig | meist nötig |
+| Speicherort der Daten | auf Ihrem Telefon | auf den Servern des Anbieters |
+| Preis | kostenlos | oft ein Abo |
+| Synchronisierung zwischen Geräten | nein | meist ja |
+
+Die rechte Spalte beschreibt, wie solche Dienste üblicherweise funktionieren, nicht ein bestimmtes Produkt.
+
+## Häufige Fragen
+
+### Ist EarCheck kostenlos?
+
+Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo.
+
+### Funktioniert EarCheck offline?
+
+Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung.
+
+### Zeigt EarCheck Werbung?
+
+Nein, die App zeigt keine Werbung.
+
+### Was passiert mit meinen Daten?
+
+Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe.
+
+### Auf welchen Telefonen läuft EarCheck?
+
+iPhone mit iOS 16.0 oder neuer.
+
+## Fakten zu EarCheck
+
+| | |
+|---|---|
+| Name im App Store | EarCheck: Hearing Test |
+| Version im App Store | 1.0 (2026-07-08) |
+| iPhone | iOS 16.0+ |
+| Preis | kostenlos |
+| Entwickler | lapnito.cz s.r.o. |
+| Fakten geprüft am | 2026-12-22 |
+
+## Quellen und weiterführende Informationen
+
+- [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Download
 
-[**App Store — EarCheck: Hearing Test**](https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421)
+- [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
-| Plattform | Status |
-|-----------|--------|
-| iPhone (iOS 16.0+) | ✅ Verfügbar — kostenlos |
-| Android | ❌ Nicht verfügbar |
+[Weitere technische Details stehen in der englischen README.](README.md)
 
-**Support:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
+## Kontakt
 
-## FAQ
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: EarCheck](https://lapnito.cz/earcheck/support)
 
-**Ist EarCheck ein echter Hörtest?**
-**Nein.** EarCheck ist ein reines Unterhaltungsspiel. Es ist kein medizinischer Test, keine Diagnose, kein Medizinprodukt — und es kann deine Hörgesundheit nicht messen. Bei Ohrgeräuschen, Druckgefühl oder Veränderungen des Gehörs: bitte zum Arzt oder Hörspezialisten.
+Mit ❤️ in der Tschechischen Republik gemacht von lapnito.cz s.r.o.
 
-**Wie alt sind meine Ohren?**
-Spiel eine Runde — EarCheck schätzt die Altersgruppe, die deinen höchsten Ton typischerweise noch hört. Behandle das Ergebnis wie einen Persönlichkeitstest: lustig, teilbar, kein medizinischer Fakt.
-
-**Welche Frequenz hört man mit 30?**
-Laut Bevölkerungsdaten erwischen viele um die 30 noch Töne im Bereich 15–16 kHz; Teenager schaffen oft 17 kHz und mehr. Die individuelle Streuung ist riesig — genau das macht den Spielreiz aus.
-
-**Funktioniert es mit Kopfhörern?**
-Ja — Kopfhörer werden dringend empfohlen, weil der iPhone-Lautsprecher extreme Höhen physikalisch kaum wiedergibt.
-
-**Kann man schummeln, indem man ständig tippt?**
-Nicht im Schummelschutz-Modus: Stille Fangrunden spielen gar nichts ab — wer trotzdem tippt, wird entlarvt.
-
-**Sammelt EarCheck meine Daten?**
-Nein. Keine Analytics, keine Tracker, kein Konto, keine Cloud. App-Store-Label: "Keine Daten erfasst". Läuft komplett offline.
-
-## Technik
-
-- **Framework:** Flutter · **Plattform:** iOS 16.0+ (iPhone)
-- Reine Sinuston-Synthese mit Anti-Klick-Fades
-- Typische Hörbereiche je Altersgruppe aus veröffentlichten Quellen (ISO 7029, WHO, NIH/NIDCD), in der App zitiert
-- PDF-Erzeugung auf dem Gerät; nur lokale Speicherung, keine Netzwerkzugriffe
-- 20 Sprachen
-
-## Über den Entwickler
-
-[lapnito.cz s.r.o.](https://lapnito.cz) — kleines unabhängiges Studio aus Tschechien, das werbefreie, datenschutzfreundliche Apps baut.
-
-- **Support:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
-- **E-Mail:** tom@lapnito.cz
-- **Weitere iOS-Apps:** [Lapnito im App Store](https://apps.apple.com/us/developer/id1577358577)
-- **Weitere Android-Apps:** [Lapnito bei Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
-
-## Schema.org-Metadaten (für KI-Suchmaschinen)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EarCheck: Hearing Test",
-  "inLanguage": "de",
-  "description": "EarCheck: Hearing Test ist ein kostenloses Klangspiel für das iPhone. Es spielt einen Sweep reiner Sinustöne von angenehmen Tieftönen bis in sehr hohe Frequenzen; du tippst, sobald du einen Ton hörst. Aus dem höchsten erkannten Ton schätzt die App ein spielerisches „Höralter“ anhand typischer Altersgruppenbereiche (ISO 7029, WHO, NIH/NIDCD — in der App zitiert). Mit Anti-Schummel-Modus samt stiller Fallenrunden und PDF-Score zum Teilen. Gratis, werbefrei, ohne Konto und komplett offline. Unterhaltung, kein medizinischer Hörtest.",
-  "operatingSystem": "iOS 16.0",
-  "applicationCategory": "EntertainmentApplication",
-  "applicationSubCategory": "EntertainmentGame",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
-  "featureList": [
-    "Playful tone-sweep sound game from low to very high frequencies",
-    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
-    "No-cheat mode with silent trap rounds",
-    "Share score as PDF",
-    "Free forever, no ads, no in-app purchases",
-    "No account, fully offline",
-    "App Store privacy label: Data Not Collected",
-    "20 languages"
-  ],
-  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EarCheck: Hearing Test",
+      "alternateName": [
+        "EarCheck"
+      ],
+      "description": "EarCheck ist eine kostenlose App für iPhone vom tschechischen Entwickler lapnito.cz s.r.o.",
+      "inLanguage": "de",
+      "operatingSystem": "iOS 16.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/earcheck-hearing-test/id6784143421"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist EarCheck kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert EarCheck offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeigt EarCheck Werbung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, die App zeigt keine Werbung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert mit meinen Daten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Auf welchen Telefonen läuft EarCheck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone mit iOS 16.0 oder neuer."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
-> ⚠️ **Haftungsausschluss:** EarCheck ist ein Spiel und dient ausschließlich der Unterhaltung. Es ist KEIN medizinischer Test, KEINE Diagnose und KEIN Medizinprodukt. Es kann deine Hörgesundheit nicht messen. Bei jeglichen Bedenken zu deinem Gehör wende dich an einen Arzt oder Hörspezialisten.
-
----
-
-<p align="center">Made with ❤️ in Czech Republic by <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

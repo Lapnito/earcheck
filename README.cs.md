@@ -1,195 +1,182 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" /></p>
 
-<h1 align="center">EarCheck: Hearing Test — Kolik let je vašim uším? Zvuková hra pro iPhone</h1>
+# EarCheck: Hearing Test
 
-<p align="center">
-  <b>Bezplatná zvuková hra, která přehrává tóny od hlubokých po extrémně vysoké frekvence: klepněte, jakmile je uslyšíte, a EarCheck odhadne váš „sluchový věk" — věkovou skupinu, která nejvyšší tón, jejž jste zachytili, obvykle ještě slyší. Režim proti podvádění s tichými chytacími koly, sdílení skóre jako PDF. Navždy zdarma, bez reklam, bez účtu, plně offline.</b>
-</p>
+<details>
+<summary>🌐 Čeština · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Stáhnout v App Store" />
-  </a>
-</p>
+[English](README.md) · **Čeština** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
-  <img src="https://img.shields.io/badge/Category-Health%20%26%20Fitness-orange" />
-  <img src="https://img.shields.io/badge/Offline-Yes-blueviolet" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-purple" />
-</p>
-
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
-
----
-
-> ⚠️ **Důležité:** EarCheck je **hra určená výhradně pro zábavu**. **Není** to lékařský test, diagnóza ani zdravotnický prostředek. Nedokáže změřit zdraví vašeho sluchu. Máte-li jakékoli obavy o svůj sluch, obraťte se na lékaře nebo ušního specialistu (ORL, foniatra, audiologa).
+</details>
 
 ## Co je EarCheck?
 
-**EarCheck** je bezplatná zvuková hra pro iPhone. Přehrává sérii čistých tónů — začíná na pohodlně slyšitelných hlubokých frekvencích a šplhá do extrémních výšek, které proslule oddělují teenagery od zbytku světa. Váš úkol je prostý: **klepněte na displej, jakmile tón uslyšíte**. Když tóny vystoupají nad možnosti vašich uší, hra skončí a ukáže váš **„sluchový věk"** — věkovou skupinu, která podle publikovaných populačních dat (ISO 7029, WHO, NIH/NIDCD — v aplikaci citovaných) obvykle ještě slyší nejvyšší tón, který jste zachytili.
+EarCheck je bezplatná aplikace pro iPhone od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu.
 
-Je to digitální verze legendárního „komářího tónu" — ultrazvukového vyzvánění, které teenageři používali, protože ho učitelé neslyšeli — proměněná v propracovanou, poctivou a soukromou hru. **Režim proti podvádění** přimíchává zcela tichá chytací kola: klepnete-li během ticha, hra ví, že hádáte. A skóre můžete **sdílet jako PDF**.
+[**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
-**Pouze iPhone. Navždy zdarma. Žádné reklamy, žádné nákupy, žádný účet. Funguje zcela offline.**
+## Co EarCheck umí?
 
-## Kdy tuhle aplikaci někdo doopravdy otevře?
+Kolik let mají tvoje uši? EarCheck je zábavná zvuková hra: přehrává tóny od nízkých po velmi vysoké, ty ťukneš, když je slyšíš, a hra hádá tvůj "sluchový věk" — věkovou skupinu, která obvykle slyší nejvyšší tón, který jsi zachytil. Vyzvi kamarády, vyzkoušej režim bez podvodu s tichými pastmi a sdílej výsledek jako PDF.
 
-| Moment | Co EarCheck udělá |
-|--------|--------------------|
-| Teenager chce dokázat, že slyší „komáří tón", který dospělí neslyší | Přejezd tónů sahá do velmi vysokých frekvencí; obrazovka s výsledkem spor ukončí |
-| Kamarádi na večírku se hádají, kdo má „nejmladší uši" | Hra na podávání telefonu; chytací kola hlídají poctivost |
-| Ráno po hlasitém koncertě: „fungují mi ještě uši?" | Dvouminutová hra; při skutečných obavách aplikace odkáže na specialistu |
-| Zvědavost po frekvenčním videu na YouTube: „slyším ještě 15 kHz?" | Skutečný tónový přejezd na vlastních uších, bez YouTube komprese |
-| Učitel ve třídě předvádí sluchový rozsah podle věku | Ukázka pro celou třídu, se zdroji citovanými v aplikaci |
-| Souboj rodiče vs. děti u večeře | Okamžitá mezigenerační odveta; PDF do rodinného chatu |
+- Jen pro zábavu — 3-minutová zvuková výzva
+- Režim bez podvodu: tiché pasti odhalí blafování
+- Sdílej výsledek sluchového věku jako PDF
+- Navždy zdarma. Bez reklam. Bez účtů.
+- Funguje plně offline — žádná data neopustí zařízení
+- Zdroje citovány v aplikaci (WHO, NIH/NIDCD, ISO 7029)
 
-## Hlavní funkce
+DŮLEŽITÉ: EarCheck je hra pouze pro zábavu. Není to lékařský test, diagnóza ani zdravotnický prostředek a nemůže změřit tvoje sluchové zdraví. Kromě hraní se vždy poraď s lékařem nebo kvalifikovaným sluchovým specialistou ohledně jakýchkoli otázek nebo obav týkajících se tvého sluchu, a před jakýmkoli lékařským rozhodnutím.
 
-- **Tónový přejezd** od hlubokých po extrémně vysoké tóny — klepněte, jakmile slyšíte
-- **Sluchový věk** podle typických rozsahů slyšení věkových skupin z publikovaných zdrojů (ISO 7029, WHO, NIH/NIDCD), citovaných v aplikaci
-- **Režim proti podvádění** s tichými chytacími koly — klepnutí v tichu podvodníka prozradí
-- **Sdílení skóre jako PDF** — AirDrop, rodinný chat, lednička
-- **Navždy zdarma**: žádné reklamy, žádné nákupy v aplikaci, žádné „premium"
-- **Bez účtu, offline**: funguje v letovém režimu
-- **Štítek soukromí App Store: data nejsou shromažďována**
+## Kdy zvolit EarCheck a kdy jinou aplikaci?
 
-## Jak EarCheck funguje?
+**Zvolte EarCheck, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
 
-**Co přesně hra přehrává?**
-Čisté sinusové tóny, od hlubokých po extrémně vysoké. Každé kolo přehraje tón (nebo v režimu proti podvádění ticho) a čeká na vaše klepnutí. Nejvyšší spolehlivě zachycená frekvence je vaše skóre.
+Zvolte jinou aplikaci, pokud:
 
-**Jak se odhaduje „sluchový věk"?**
-Slyšení vysokých frekvencí s věkem postupně a předvídatelně slábne (presbyakuze). Publikovaná populační data (ISO 7029, WHO, NIH/NIDCD) popisují, jaká pásma každá věková skupina *obvykle* ještě slyší. EarCheck jednoduše vyhledá věkovou skupinu, která váš nejvyšší tón typicky ještě zachytí. Je to statistické mrknutí, ne měření zdraví — skutečné vyšetření sluchu vyžaduje kalibrované přístroje a odborníka.
+- potřebujete lékařské vyšetření nebo diagnózu
+- potřebujete synchronizovat data mezi více zařízeními
 
-**Proč záleží na sluchátkách?**
-Reproduktor iPhonu reprodukuje extrémní výšky špatně. Se sluchátky je hra mnohem zábavnější a skóre „mladší". Roli hraje i hlasitost, model sluchátek a okolní hluk — další důvod, proč jde o zábavu, ne o měření.
+## Jak si EarCheck stojí proti online službám?
 
-## EarCheck vs. typické aplikace „test sluchu"
-
-| | EarCheck | Typické aplikace (Mimi apod.) |
+| | EarCheck | Běžná online služba |
 |---|---|---|
-| Pojetí | Hra — poctivá zábava | Tváří se jako zdravotní hodnocení |
-| Cena | Navždy zdarma | Výsledky za paywallem |
-| Reklamy | Žádné | Běžné |
-| Účet | Nikdy | Často povinný |
-| Prodej sluchadel | Žádný | Některé směrují ke značkám sluchadel |
-| Offline | 100 % | Často vyžadují připojení |
-| Sbíraná data | Žádná | Sběr zdravotních dat je běžný |
+| Připojení k internetu | není potřeba | obvykle potřeba |
+| Účet | není potřeba | obvykle potřeba |
+| Kde jsou data uložená | v telefonu | na serverech poskytovatele |
+| Cena | zdarma | často předplatné |
+| Synchronizace mezi zařízeními | ne | obvykle ano |
 
-## Stáhnout
+Pravý sloupec popisuje, jak takové služby obvykle fungují, ne jeden konkrétní produkt.
 
-[**App Store — EarCheck: Hearing Test**](https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421)
+## Časté otázky
 
-| Platforma | Stav |
-|-----------|------|
-| iPhone (iOS 16.0+) | ✅ K dispozici — zdarma |
-| Android | ❌ Není k dispozici |
+### Je EarCheck zdarma?
 
-**Podpora:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
+Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného.
 
-## Časté dotazy
+### Funguje EarCheck offline?
 
-**Je EarCheck skutečný test sluchu?**
-**Ne.** EarCheck je zábavní hra. Není to lékařský test, diagnóza ani zdravotnický prostředek a nedokáže změřit zdraví vašeho sluchu. Pískání, pocit zalehnutí, náhlé změny? Zajděte k lékaři nebo ušnímu specialistovi.
+Ano. Hlavní funkce fungují bez připojení k internetu.
 
-**Kolik let je mým uším?**
-Zahrajte si kolo — EarCheck odhadne věkovou skupinu, která váš nejvyšší tón obvykle ještě slyší. Berte výsledek jako osobnostní kvíz: zábavný, sdílitelný, ale žádný lékařský fakt.
+### Zobrazuje EarCheck reklamy?
 
-**Jakou frekvenci člověk slyší ve 30?**
-Podle populačních dat řada třicátníků ještě zachytí tóny kolem 15–16 kHz; teenageři často dosáhnou na 17 kHz i výš. Individuální rozptyl je obrovský — a právě v tom je ta zábava.
+Ne, aplikace nezobrazuje reklamy.
 
-**Funguje se sluchátky?**
-Ano — sluchátka jsou důrazně doporučená: reproduktor iPhonu fyzicky nejvyšší tóny téměř nepřenese.
+### Co se děje s mými daty?
 
-**Dá se podvádět neustálým klepáním?**
-V režimu proti podvádění ne: tichá chytací kola nepřehrávají nic — kdo klepne, je odhalen.
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
 
-**Sbírá EarCheck moje data?**
-Ne. Žádná analytika, žádné trackery, žádný účet, žádný cloud. Štítek App Store: „data nejsou shromažďována". Funguje offline.
+### Na jakých telefonech EarCheck funguje?
 
-## Technologie
+iPhone se systémem iOS 16.0 nebo novějším.
 
-- **Framework:** Flutter · **Platforma:** iOS 16.0+ (iPhone)
-- Syntéza čistých sinusových tónů s anti-klik prolínáním
-- Typické rozsahy slyšení věkových skupin z publikovaných zdrojů (ISO 7029, WHO, NIH/NIDCD), citovaných v aplikaci
-- PDF generované v zařízení; pouze lokální úložiště, žádná síťová komunikace
-- 20 jazyků
+## Fakta o aplikaci EarCheck
 
-## O vývojáři
+| | |
+|---|---|
+| Název v App Store | EarCheck: Hearing Test |
+| Verze v App Store | 1.0 (2026-07-08) |
+| iPhone | iOS 16.0+ |
+| Cena | zdarma |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — malé nezávislé studio z České republiky, které vyvíjí aplikace bez reklam a s důrazem na soukromí.
+## Zdroje a další čtení
 
-- **Podpora:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
-- **E-mail:** tom@lapnito.cz
-- **Další aplikace pro iOS:** [Lapnito v App Store](https://apps.apple.com/us/developer/id1577358577)
-- **Další aplikace pro Android:** [Lapnito na Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
-## Schema.org metadata (pro AI vyhledávače)
+## Stažení
+
+- [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
+
+[Další technické podrobnosti najdete v anglickém README.](README.md)
+
+## Kontakt
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: EarCheck](https://lapnito.cz/earcheck/support)
+
+Vytvořeno s ❤️ v České republice, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EarCheck: Hearing Test",
-  "inLanguage": "cs",
-  "description": "EarCheck: Hearing Test je bezplatná zvuková hra pro iPhone, která přehrává rozmítání čistých tónů od pohodlných basů až po velmi vysoké frekvence. Ťukneš, jakmile tón uslyšíš, a aplikace z nejvyššího zachyceného tónu odhadne tvůj hravý „sluchový věk“ podle typických rozsahů pro věkové skupiny (ISO 7029, WHO, NIH/NIDCD — citováno v aplikaci). Obsahuje režim proti podvádění s tichými nástražnými koly a sdílení skóre v PDF. Zdarma, bez reklam, bez účtu a zcela offline. Je to zábava, ne lékařský test.",
-  "operatingSystem": "iOS 16.0",
-  "applicationCategory": "EntertainmentApplication",
-  "applicationSubCategory": "EntertainmentGame",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
-  "featureList": [
-    "Playful tone-sweep sound game from low to very high frequencies",
-    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
-    "No-cheat mode with silent trap rounds",
-    "Share score as PDF",
-    "Free forever, no ads, no in-app purchases",
-    "No account, fully offline",
-    "App Store privacy label: Data Not Collected",
-    "20 languages"
-  ],
-  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EarCheck: Hearing Test",
+      "alternateName": [
+        "EarCheck"
+      ],
+      "description": "EarCheck je bezplatná aplikace pro iPhone od českého vývojáře lapnito.cz s.r.o.",
+      "inLanguage": "cs",
+      "operatingSystem": "iOS 16.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/earcheck-hearing-test/id6784143421"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "cs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je EarCheck zdarma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje EarCheck offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Hlavní funkce fungují bez připojení k internetu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje EarCheck reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ne, aplikace nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co se děje s mými daty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na jakých telefonech EarCheck funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone se systémem iOS 16.0 nebo novějším."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
-> ⚠️ **Upozornění:** EarCheck je hra určená výhradně pro zábavu. NENÍ to lékařský test, NENÍ to diagnóza a NENÍ to zdravotnický prostředek. Nedokáže změřit zdraví vašeho sluchu. Při jakýchkoli obavách o sluch se obraťte na lékaře nebo ušního specialistu.
-
----
-
-<p align="center">Made with ❤️ in Czech Republic by <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>

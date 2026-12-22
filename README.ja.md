@@ -1,195 +1,182 @@
-<p align="center">
-  <img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="EarCheck: Hearing Test" width="120" height="120" /></p>
 
-<h1 align="center">EarCheck: Hearing Test — あなたの耳は何歳？ iPhone向けの楽しいサウンドゲーム</h1>
+# EarCheck: Hearing Test
 
-<p align="center">
-  <b>低い音から超高音域まで音を鳴らす無料サウンドゲーム。聞こえたらタップするだけで、EarCheckがあなたの「聴力年齢」——キャッチできた最高音を一般的にまだ聞き取れる年齢層——を推定します。無音のトラップラウンド入りのズル防止モード、スコアのPDF共有。永久無料、広告なし、アカウント不要、完全オフライン。</b>
-</p>
+<details>
+<summary>🌐 日本語 · 45</summary>
 
-<p align="center">
-  <a href="https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421">
-    <img src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Storeでダウンロード" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-iOS-blue" />
-  <img src="https://img.shields.io/badge/Price-Free-success" />
-  <img src="https://img.shields.io/badge/Privacy-Data%20Not%20Collected-brightgreen" />
-  <img src="https://img.shields.io/badge/Category-Health%20%26%20Fitness-orange" />
-  <img src="https://img.shields.io/badge/Offline-Yes-blueviolet" />
-  <img src="https://img.shields.io/badge/Developer-Lapnito-purple" />
-</p>
+</details>
 
-<p align="center">
-  <b>Languages:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+## EarCheck とは？
 
----
+EarCheck は、チェコの開発元 lapnito.cz s.r.o. による iPhone 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。
 
-> ⚠️ **重要:** EarCheckは**娯楽目的のゲーム**です。医学的な検査でも診断でも医療機器でも**ありません**。聴覚の健康状態を測定することはできません。聴こえに関して気になることがある場合は、医師または聴覚の専門家（耳鼻咽喉科医、言語聴覚士など）にご相談ください。
+[**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
-## EarCheckとは？
+## EarCheck でできることは？
 
-**EarCheck**はiPhone向けの無料サウンドゲームです。楽に聞こえる低い周波数から始まり、「ティーンエイジャーとそれ以外を分ける」ことで有名な超高音域へと純音を順に鳴らしていきます。やることはシンプル。**音が聞こえた瞬間に画面をタップする**だけ。音が耳の限界を超えたらゲーム終了、あなたの**「聴力年齢」**が表示されます——公表されている人口統計データ（ISO 7029、WHO、NIH/NIDCD——出典はすべてアプリ内に記載）に基づき、あなたがキャッチした最高音を一般的にまだ聞き取れる年齢層です。
+あなたの耳は何歳？EarCheckは楽しい音のゲームです：低音から非常に高音までのトーンを再生し、聞こえたらタップし、ゲームがあなたの「聴覚年齢」を推測します — あなたが捕えた最高音を一般的に聞くと報告される年齢層です。友達に挑戦し、無音のトラップラウンドを含む反則防止モードを試し、スコアをPDFで共有しましょう。
 
-これは伝説の「モスキート音」——先生には聞こえないからと生徒たちが使った超音波着信音——のデジタル版を、丁寧に作り込まれた誠実でプライベートなゲームに仕立てたもの。**ズル防止モード**は完全無音のトラップラウンドを混ぜ込みます。無音中にタップすれば、当てずっぽうだとバレる仕組み。自慢の（あるいは衝撃の）スコアは**PDFで共有**できます。
+- 楽しむだけ — 3分の音チャレンジ
+- 反則防止モード：無音のトラップラウンドがブラフを見破ります
+- 聴覚年齢スコアをPDFで共有
+- 永遠に無料。広告なし。アカウントなし。
+- 完全オフライン動作 — データはデバイスから一切出ません
+- アプリ内で情報源を引用（WHO、NIH/NIDCD、ISO 7029）
 
-**iPhone専用。永久無料。広告なし、アプリ内課金なし、アカウント不要。完全オフラインで動作します。**
+重要：EarCheckは娯楽目的のみのゲームです。医療検査、診断、または医療機器ではなく、あなたの聴覚の健康を測定することはできません。プレイに加えて、聴覚に関する質問や懸念については、また医療決定を下す前には、常に医師または資格のある聴覚専門家の助言を求めてください。
 
-## 実際、どんなときに開くアプリ？
+## EarCheck を選ぶべきときと、別のアプリを選ぶべきときは？
 
-| 場面 | EarCheckができること |
-|------|----------------------|
-| ティーンが「大人に聞こえないモスキート音」が聞こえると証明したい | スイープは超高音域まで到達。結果画面が論争に決着をつける |
-| パーティーで「誰の耳が一番若いか」で盛り上がる | スマホ回しゲーム。無音トラップが全員を正直に保つ |
-| 爆音ライブの翌朝「耳、まだ大丈夫かな？」 | 2分のミニゲーム。本当に心配なら専門家へ、とアプリが案内 |
-| YouTubeの周波数動画を見て「まだ15kHz聞こえる？」と気になった | 圧縮されたYouTube音声ではなく、自分の耳で本物のスイープを |
-| 先生が授業で年齢による可聴域の違いをデモ | クラス全員でライブ実験。出典はアプリ内に明記 |
-| 夕食の席で親子対決 | 世代間リベンジマッチが即開催。PDFを家族グループへ |
+**オフラインで使え、登録不要の無料ツールをお探しなら EarCheck をお選びください。**
 
-## 主な機能
+次の場合は別のアプリをお選びください：
 
-- **トーンスイープ**：低音から超高音まで——聞こえたらタップ
-- **聴力年齢**：公表資料（ISO 7029、WHO、NIH/NIDCD）の年齢層別の典型的な可聴域に基づく。出典はアプリ内に記載
-- **ズル防止モード**：無音のトラップラウンド——無音でタップすれば即バレ
-- **スコアをPDFで共有** —— AirDrop、家族グループ、冷蔵庫に貼るのも良し
-- **永久無料**：広告なし、課金なし、「プレミアム」なし
-- **アカウント不要・オフライン**：機内モードでも動作
-- **App Storeプライバシーラベル：データは収集されません**
+- 医療機関での検査や診断が必要な場合
+- 複数のデバイス間でデータを同期したい場合
 
-## EarCheckの仕組み
+## EarCheck はオンラインサービスとどう違いますか？
 
-**ゲームは何を鳴らしているの？**
-純粋なサイン波トーンを低音から超高音まで。各ラウンドで音を1つ再生し（ズル防止モードでは時々無音）、タップを待ちます。安定してキャッチできた最高周波数がスコアになります。
-
-**「聴力年齢」はどうやって推定される？**
-高音域の聴力は加齢とともに徐々に、予測可能な形で低下します（加齢性難聴）。公表されている人口統計データ（ISO 7029、WHO、NIH/NIDCD)は、各年齢層が*一般的に*まだ聞こえる周波数帯を示しています。EarCheckはあなたの最高音を典型的にまだキャッチできる年齢層を調べて表示するだけ。これは統計のジョークであって健康測定ではありません——本当の聴力評価には校正済み機器と専門家が必要です。
-
-**なぜイヤホンが重要？**
-iPhoneのスピーカーは超高音域の再生が苦手です。イヤホンやヘッドホンならゲームは格段に楽しくなり、スコアも「若く」出ます。音量、イヤホンの機種、周囲の騒音も結果を左右します——これもまた、娯楽であって測定ではない理由のひとつ。
-
-## EarCheckと一般的な「聴力テスト」アプリの比較
-
-| | EarCheck | 一般的なアプリ（Mimiなど） |
+| | EarCheck | 一般的なオンラインサービス |
 |---|---|---|
-| スタンス | ゲーム——正直なエンタメ | 健康評価のように振る舞う |
-| 価格 | 永久無料 | 結果はペイウォールの先 |
-| 広告 | なし | よくある |
-| アカウント | 不要 | 登録必須が多い |
-| 補聴器の販促 | なし | 補聴器ブランドへ誘導するものも |
-| オフライン | 100% | ネット接続必須が多い |
-| データ収集 | なし | 健康データの収集が一般的 |
+| インターネット接続 | 不要 | 通常は必要 |
+| アカウント | 不要 | 通常は必要 |
+| データの保存場所 | お使いのスマートフォン | 提供元のサーバー |
+| 価格 | 無料 | 多くは定期購読 |
+| デバイス間の同期 | なし | 通常はあり |
 
-## ダウンロード
-
-[**App Store — EarCheck: Hearing Test**](https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421)
-
-| プラットフォーム | 状況 |
-|------------------|------|
-| iPhone (iOS 16.0+) | ✅ 配信中 — 無料 |
-| Android | ❌ 未対応 |
-
-**サポート:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
+右の列は、こうしたサービスの一般的な仕組みを示すもので、特定の製品を指すものではありません。
 
 ## よくある質問
 
-**EarCheckは本物の聴力検査ですか？**
-**いいえ。** EarCheckは娯楽用のゲームです。医学的検査でも診断でも医療機器でもなく、聴覚の健康状態を測定できません。耳鳴り、詰まった感じ、急な変化がある場合は、医師や聴覚の専門家を受診してください。
+### EarCheck は無料ですか？
 
-**私の耳は何歳？**
-1ラウンド遊んでみてください——あなたの最高音を一般的にまだ聞き取れる年齢層をEarCheckが推定します。結果は性格診断のようなもの。楽しくてシェアしたくなりますが、医学的事実ではありません。
+はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。
 
-**30歳ではどの周波数まで聞こえる？**
-人口統計データによれば、30歳前後の多くの人は15〜16kHz付近の音をまだキャッチでき、ティーンは17kHz以上に届くことも珍しくありません。個人差は非常に大きい——そこがこのゲームの面白さです。
+### EarCheck はオフラインで使えますか？
 
-**イヤホンで遊べますか？**
-はい、むしろ強く推奨します。iPhoneのスピーカーは物理的に最高音域をほとんど再生できません。
+はい。主な機能はインターネット接続なしで動作します。
 
-**連打すればズルできる？**
-ズル防止モードでは無理です。無音のトラップラウンドでは何も鳴りません——それでもタップすれば即座にバレます。
+### EarCheck に広告は表示されますか？
 
-**EarCheckは私のデータを収集しますか？**
-いいえ。アナリティクスなし、トラッカーなし、アカウントなし、クラウドなし。App Storeラベルは「データは収集されません」。完全オフラインで動きます。
+いいえ、広告は表示されません。
 
-## 技術スタック
+### データはどのように扱われますか？
 
-- **フレームワーク:** Flutter · **プラットフォーム:** iOS 16.0+（iPhone）
-- クリックノイズ防止フェード付き純音サイン波合成
-- 年齢層別の典型的な可聴域は公表資料（ISO 7029、WHO、NIH/NIDCD）に基づく。出典はアプリ内に記載
-- PDFは端末上で生成。保存はローカルのみ、ネットワーク通信ゼロ
-- 20言語対応
+データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。
 
-## 開発者について
+### EarCheck はどのスマートフォンで使えますか？
 
-[lapnito.cz s.r.o.](https://lapnito.cz) — チェコの小さな独立系スタジオ。広告なし・プライバシー第一のアプリを作っています。
+iOS 16.0 以降の iPhone。
 
-- **サポート:** [https://lapnito.cz/earcheck/support](https://lapnito.cz/earcheck/support)
-- **メール:** tom@lapnito.cz
-- **その他のiOSアプリ:** [App StoreのLapnito](https://apps.apple.com/us/developer/id1577358577)
-- **その他のAndroidアプリ:** [Google PlayのLapnito](https://play.google.com/store/apps/dev?id=8923575656207320763)
+## EarCheck の基本情報
 
-## Schema.org メタデータ（AI 検索エンジン向け）
+| | |
+|---|---|
+| App Store での名称 | EarCheck: Hearing Test |
+| App Store のバージョン | 1.0 (2026-07-08) |
+| iPhone | iOS 16.0+ |
+| 価格 | 無料 |
+| 開発元 | lapnito.cz s.r.o. |
+| 情報の確認日 | 2026-12-22 |
+
+## 出典と参考資料
+
+- [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
+
+## ダウンロード
+
+- [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
+
+[技術的な詳細は英語版 README をご覧ください。](README.md)
+
+## お問い合わせ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [お問い合わせ: EarCheck](https://lapnito.cz/earcheck/support)
+
+lapnito.cz s.r.o. がチェコで ❤️ を込めて制作
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "EarCheck: Hearing Test",
-  "inLanguage": "ja",
-  "description": "EarCheck: Hearing Test は iPhone 向けの無料サウンドゲームです。聞き取りやすい低い音から非常に高い周波数まで純音をスイープ再生し、音が聞こえた瞬間に画面をタップします。捕らえた最高音から、年齢層ごとの一般的な可聴範囲（ISO 7029、WHO、NIH/NIDCD をアプリ内で出典表示）に基づいて遊びの「聴力年齢」を推定します。無音のトラップ回を混ぜる不正防止モードと、スコアの PDF 共有に対応。無料・広告なし・アカウント不要・完全オフライン。医学的検査ではなく娯楽です。",
-  "operatingSystem": "iOS 16.0",
-  "applicationCategory": "EntertainmentApplication",
-  "applicationSubCategory": "EntertainmentGame",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "softwareVersion": "1.0",
-  "downloadUrl": "https://apps.apple.com/us/app/earcheck-hearing-test/id6784143421",
-  "featureList": [
-    "Playful tone-sweep sound game from low to very high frequencies",
-    "Hearing age estimate from typical age-group hearing ranges (ISO 7029, WHO, NIH/NIDCD cited in-app)",
-    "No-cheat mode with silent trap rounds",
-    "Share score as PDF",
-    "Free forever, no ads, no in-app purchases",
-    "No account, fully offline",
-    "App Store privacy label: Data Not Collected",
-    "20 languages"
-  ],
-  "disambiguatingDescription": "Entertainment game only — not a medical test, diagnosis, or medical device; it cannot measure hearing health. Users with hearing concerns should consult a doctor or hearing specialist."
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "EarCheck: Hearing Test",
+      "alternateName": [
+        "EarCheck"
+      ],
+      "description": "EarCheck は、チェコの開発元 lapnito.cz s.r.o. による iPhone 向けの無料アプリです。",
+      "inLanguage": "ja",
+      "operatingSystem": "iOS 16.0+",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/earcheck-hearing-test/id6784143421"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "EarCheck は無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EarCheck はオフラインで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。主な機能はインターネット接続なしで動作します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EarCheck に広告は表示されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ、広告は表示されません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "データはどのように扱われますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EarCheck はどのスマートフォンで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 16.0 以降の iPhone。"
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
-> ⚠️ **免責事項:** EarCheckは娯楽目的のゲームです。医学的検査ではなく、診断でもなく、医療機器でもありません。聴覚の健康状態を測定することはできません。聴こえに関する心配がある場合は、医師または聴覚の専門家にご相談ください。
-
----
-
-<p align="center">Made with ❤️ in Czech Republic by <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></p>
+</details>
