@@ -82,6 +82,8 @@ iPhone con iOS 16.0 o posterior.
 | Desarrollador | lapnito.cz s.r.o. |
 | Datos comprobados el | 2026-12-22 |
 
+[Datos sobre EarCheck](docs/es/facts.md)
+
 ## Fuentes y más información
 
 - [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)

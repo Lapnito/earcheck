@@ -11,7 +11,7 @@
 
 ## EarCheck nedir?
 
-EarCheck, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır.
+EarCheck, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır. Kulaklarınız kaç yaşında? EarCheck eğlenceli bir ses oyunudur: alçaktan çok yüksek perdeye kadar tonlar çalar, siz duyduğunuzda dokunursunuz ve oyun "işitme yaşınızı" tahmin eder — yakaladığınız en yüksek tonu genellikle duyduğu bildirilen yaş grubu.
 
 [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
@@ -81,6 +81,8 @@ iOS 16.0 veya üzeri sürüme sahip iPhone.
 | Fiyat | ücretsiz |
 | Geliştirici | lapnito.cz s.r.o. |
 | Bilgilerin kontrol tarihi | 2026-12-22 |
+
+[EarCheck hakkında bilgiler](docs/tr/facts.md)
 
 ## Kaynaklar ve ek okumalar
 

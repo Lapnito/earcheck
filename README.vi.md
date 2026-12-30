@@ -82,6 +82,8 @@ iPhone chạy iOS 16.0 trở lên.
 | Nhà phát triển | lapnito.cz s.r.o. |
 | Ngày kiểm tra thông tin | 2026-12-22 |
 
+[Thông tin về EarCheck](docs/vi/facts.md)
+
 ## Nguồn và tài liệu đọc thêm
 
 - [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)

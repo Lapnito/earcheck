@@ -11,7 +11,7 @@
 
 ## O que é EarCheck?
 
-EarCheck é uma aplicação gratuita para iPhone do programador checo lapnito.cz s.r.o. Funciona sem ligação à Internet e não precisa de conta. Não há compras na aplicação. A aplicação não mostra anúncios. Os seus dados ficam no telemóvel.
+EarCheck é uma aplicação gratuita para iPhone do programador checo lapnito.cz s.r.o. Funciona sem ligação à Internet e não precisa de conta. Não há compras na aplicação. A aplicação não mostra anúncios. Os seus dados ficam no telemóvel. Que idade têm os teus ouvidos?
 
 [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
@@ -81,6 +81,8 @@ iPhone com iOS 16.0 ou posterior.
 | Preço | grátis |
 | Programador | lapnito.cz s.r.o. |
 | Factos verificados em | 2026-12-22 |
+
+[Factos sobre EarCheck](docs/pt-PT/facts.md)
 
 ## Fontes e leitura adicional
 

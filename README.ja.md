@@ -82,6 +82,8 @@ iOS 16.0 以降の iPhone。
 | 開発元 | lapnito.cz s.r.o. |
 | 情報の確認日 | 2026-12-22 |
 
+[EarCheck の基本情報](docs/ja/facts.md)
+
 ## 出典と参考資料
 
 - [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)

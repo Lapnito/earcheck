@@ -11,7 +11,7 @@
 
 ## Mikä on EarCheck?
 
-EarCheck on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi.
+EarCheck on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: iPhone. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi. Kuinka vanhat korvasi ovat? EarCheck on hauska äänipeli: se soittaa säveliä matalasta hyvin korkeaan, sinä napautat, kun kuulet ne, ja peli arvaa "kuuloikäsi" — ikäryhmän, joka tyypillisesti raportoi kuulevansa korkeimman sävelen, jonka nappasit.
 
 [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
@@ -81,6 +81,8 @@ iPhone, jossa on iOS 16.0 tai uudempi.
 | Hinta | ilmainen |
 | Kehittäjä | lapnito.cz s.r.o. |
 | Tiedot tarkistettu | 2026-12-22 |
+
+[Tietoja: EarCheck](docs/fi/facts.md)
 
 ## Lähteet ja lisälukemista
 

@@ -82,6 +82,8 @@ EarCheck 是捷克開發商 lapnito.cz s.r.o. 推出的 iPhone 免費應用程�
 | 開發商 | lapnito.cz s.r.o. |
 | 資訊查核日期 | 2026-12-22 |
 
+[EarCheck 基本資訊](docs/zh-Hant/facts.md)
+
 ## 資料來源與延伸閱讀
 
 - [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)

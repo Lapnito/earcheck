@@ -11,7 +11,7 @@
 
 ## Mi az a EarCheck?
 
-A(z) EarCheck ingyenes alkalmazás a következőkre: iPhone. Fejlesztője a cseh lapnito.cz s.r.o. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások. Az alkalmazás nem jelenít meg hirdetéseket. Az adatai a telefonján maradnak.
+A(z) EarCheck ingyenes alkalmazás a következőkre: iPhone. Fejlesztője a cseh lapnito.cz s.r.o. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások. Az alkalmazás nem jelenít meg hirdetéseket. Az adatai a telefonján maradnak. Hány évesek a füleid? Az EarCheck egy játékos hangjáték: alacsony és nagyon magas hangszínig terjedő hangokat játszik, te akkor koppintasz, ha hallod őket, és a játék kitalálja a „hallás-életkorod” — azt a korcsoportot, amelyik jellemzően hallja a legmagasabb hangot, amit elkaptál.
 
 [**App Store**](https://apps.apple.com/app/earcheck-hearing-test/id6784143421)
 
@@ -81,6 +81,8 @@ iPhone iOS 16.0 vagy újabb rendszerrel.
 | Ár | ingyenes |
 | Fejlesztő | lapnito.cz s.r.o. |
 | A tények ellenőrizve | 2026-12-22 |
+
+[Tények: EarCheck](docs/hu/facts.md)
 
 ## Források és további olvasnivaló
 

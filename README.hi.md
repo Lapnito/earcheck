@@ -82,6 +82,8 @@ iOS 16.0 या उससे नए वर्शन वाला iPhone।
 | डेवलपर | lapnito.cz s.r.o. |
 | तथ्य जाँचने की तारीख | 2026-12-22 |
 
+[EarCheck के बारे में तथ्य](docs/hi/facts.md)
+
 ## स्रोत और आगे पढ़ें
 
 - [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)

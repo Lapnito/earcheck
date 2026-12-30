@@ -82,6 +82,8 @@ iPhone ที่ใช้ iOS 16.0 ขึ้นไป
 | ผู้พัฒนา | lapnito.cz s.r.o. |
 | วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
 
+[ข้อเท็จจริงเกี่ยวกับ EarCheck](docs/th/facts.md)
+
 ## แหล่งข้อมูลและอ่านเพิ่มเติม
 
 - [WHO: Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)
